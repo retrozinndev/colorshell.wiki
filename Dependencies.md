@@ -8,5 +8,10 @@
 - [`swaync`](/ErikReider/SwayNotificationCenter): Notification Center and Daemon
 - [`wofi`](https://hg.sr.ht/~scoopta/wofi): Application Launcher and dmenu
 - [`wlogout`](/ArtsyMacaw/wlogout): Logout menu
+- [`cliphist`](/sentriz/cliphist): Clipboard manager
 
-You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their source code.
+# Optional packages
+- [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration.
+- [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
+
+<p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their source code.</p>
