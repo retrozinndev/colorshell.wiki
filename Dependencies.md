@@ -1,17 +1,42 @@
-# Dotfiles necessary packages
+# 📦 Recommended
+
+> ℹ️ **Notice**: package names listed here are from the **Arch Linux repos**. **Some can also have the same name**, but others may not. Remember to check which packages are available for your distro before applying the dotfiles(**you can build any if needed**).
 
 - [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lockscreen for Hyprland
-- [`hyprshot`](/Gustash/Hyprshot): Unofficial screenshot tool for Hyprland
-- [`waybar`](/Alexays/Waybar): Status Bar
+- [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
+- [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this emulator to run commands in Hyprland)
+- [`waybar`](/Alexays/Waybar): Status Bar that supports GTK CSS
 - [`swaync`](/ErikReider/SwayNotificationCenter): Notification Center and Daemon
-- [`wofi`](https://hg.sr.ht/~scoopta/wofi): Application Launcher and dmenu
+- [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust
 - [`wlogout`](/ArtsyMacaw/wlogout): Logout menu
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
 
-# Optional packages
-- [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration.
+# 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
+- [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
+- [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screensharing).
 
-<p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their source code.</p>
+<p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
+
+## 💡 Tips
+If you can't find a package, that is listed here, in your package manager, here are some tips to get it your distro!
+
+### <img alt="logo" src="https://upload.wikimedia.org/wikipedia/commons/4/41/Fedora_icon_%282021%29.svg" width=18> Fedora
+On Fedora, if the package is not available through [dnf], you can try searching in [copr](Fedora's community repos). But remember to get a trustful one! Or you can try building your own package if you have time to do so, it would be amazing to the distro community!
+
+### Arch Linux and other Arch based distros
+You can try searching for the packages in the Official Arch Repos([pacman]), or use any of the AUR Helpers(e.g.: [yay] or [paru])
+
+<!-- External Links -->
+[dnf]: https://docs.fedoraproject.org/en-US/quick-docs/dnf
+[copr]: https://copr.fedorainfracloud.org
+
+<!-- Repository references -->
+[yay]: https://github.com/Jguer/yay
+[paru]: https://github.com/Morganamilo/paru
+
+<!-- Arch Linux Wiki -->
+[pacman]: https://wiki.archlinux.org/title/Pacman
+[aur helpers]: https://wiki.archlinux.org/title/AUR_helpers
