@@ -5,13 +5,15 @@
 - [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lockscreen for Hyprland
-- [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
+- [`hyprshot`](/Gustash/Hyprshot)[AUR]: Screenshot tool for Hyprland
+- [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this emulator to run commands in Hyprland)
 - [`waybar`](/Alexays/Waybar): Status Bar that supports GTK CSS
 - [`swaync`](/ErikReider/SwayNotificationCenter): Notification Center and Daemon
 - [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust
 - [`wlogout`](/ArtsyMacaw/wlogout): Logout menu
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
+- [`python-pywal`](/dylanaraps/pywal): Amazing colorscheme generator
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
