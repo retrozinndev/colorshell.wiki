@@ -14,3 +14,14 @@ You can do that by pressing <kbd>SUPER</kbd> + <kbd>V</kbd>, Anyrun will popup y
 
 ## ⏯️ Waybar Media widget
 From the official [Alexays/Waybar](/Alexays/Waybar) repository, this widget uses a script included in the repo that uses Playerctl to control the media that is currently playing. You can click on the widget to pause, scroll up to next and scroll down for previous.
+
+## ⌨️ Keybindings
+### Opening the Terminal(Kitty)
+You can do so by pressing <kbd>SUPER</kbd> + <kbd>K</kbd>.
+
+### Moving Windows
+You can move windows using <kbd>SUPER</kbd> + <kbd>Shift</kbd> + <kbd>Up/Down/Left/Right</kbd>
+
+<p>
+
+</p>
