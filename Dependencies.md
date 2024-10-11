@@ -4,7 +4,7 @@
 
 - [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
-- [`hyprlock`](/hyprwm/hyprlock): Lockscreen for Hyprland
+- [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`hyprshot`](/Gustash/Hyprshot)[AUR]: Screenshot tool for Hyprland
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this emulator to run commands in Hyprland)
@@ -13,12 +13,16 @@
 - [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust
 - [`wlogout`](/ArtsyMacaw/wlogout): Logout menu
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
-- [`python-pywal`](/dylanaraps/pywal): Amazing colorscheme generator
+- [`python-pywal`](/dylanaraps/pywal): Amazing color scheme generator
+- [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
+- [`blueberry`](linuxmint/blueberry): GUI Bluetooth manager
+- [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): CLI Network manager
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
 - [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
-- [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screensharing).
+- [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
+- [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser that I daily drive (It's still in alpha, expect trouble)
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
