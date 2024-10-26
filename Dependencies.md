@@ -20,6 +20,7 @@
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
+- [`nushell`](/nushell/nushell): The amazing shell that I use everyday
 - [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
 - [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
 - [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser that I daily drive (It's still in alpha, expect trouble)
