@@ -1,4 +1,4 @@
-> ℹ️ **Notice**: package names that are listed below are from the **Arch Linux** repos. **Some can also have the same name**, but others may not. You can check which packages are available for your distro **before applying the dotfiles** (you can build any if needed);
+> ℹ️ **Notice**: package names that are listed below are from the **Arch Linux** repos. Some can also have the **same name in your distro's package repo**, but others may not. You can check which packages are available for your distro **before applying the dotfiles** (you can build any if needed);
 
 > 💡 **Tip for Arch Users**: packages with the [AUR] tag after it's name are only available inside the Arch Linux User Repository.
 
