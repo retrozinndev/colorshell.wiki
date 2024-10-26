@@ -1,6 +1,6 @@
 # Retrozinndev's dotfiles Wiki
 
-Welcome to my dotfiles Wiki!
+Welcome to my dotfiles Wiki! Here you'll find some extra information, tips and usage of my dotfiles. ❤️ 
 
 ### Table of Contents
 <p> Use this table to navigate through the Wiki.</p>
