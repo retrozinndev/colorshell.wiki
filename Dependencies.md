@@ -1,6 +1,8 @@
-# 📦 Recommended
+> ℹ️ **Notice**: package names that are listed below are from the **Arch Linux** repos. **Some can also have the same name**, but others may not. You can check which packages are available for your distro **before applying the dotfiles** (you can build any if needed);
 
-> ℹ️ **Notice**: package names listed here are from the **Arch Linux repos**. **Some can also have the same name**, but others may not. Remember to check which packages are available for your distro before applying the dotfiles(**you can build any if needed**).
+> 💡 **Tip for Arch Users**: packages with the [AUR] tag after it's name are only available inside the Arch Linux User Repository.
+
+# 📦 Recommended
 
 - [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
@@ -24,6 +26,7 @@
 - [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
 - [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
 - [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser that I daily drive (It's still in alpha, expect trouble)
+- [`clapper`](/rafostar/clapper): simple yet super cool gtk4 media player
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
