@@ -18,6 +18,9 @@
 - [`python-pywal`](/dylanaraps/pywal): Amazing color scheme generator
 - [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
 - [`blueberry`](linuxmint/blueberry): GUI Bluetooth manager
+- Polkit (authentication agent)
+  - [`kde-polkit-agent`](/KDE/polkit-kde-agent-1): KDE's polkit service; **Or**
+  - [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent)[AUR]: Hyprland's polkit agent
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): CLI Network manager
 
 # 🌟 Optional
@@ -27,6 +30,7 @@
 - [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
 - [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser that I daily drive (It's still in alpha, expect trouble)
 - [`clapper`](/rafostar/clapper): simple yet super cool gtk4 media player
+- [`fastfetch`](/fastfetch-cli/fastfetch): a pretty fast fetch made in C, available in a lot of distros
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
