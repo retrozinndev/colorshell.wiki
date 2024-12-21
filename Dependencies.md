@@ -7,28 +7,32 @@
 - [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
-- [`hyprshot`](/Gustash/Hyprshot)[AUR]: Screenshot tool for Hyprland
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
-- [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this emulator to run commands in Hyprland)
-- [`waybar`](/Alexays/Waybar): Status Bar that supports GTK CSS
-- [`swaync`](/ErikReider/SwayNotificationCenter): Notification Center and Daemon
-- [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust
-- [`wlogout`](/ArtsyMacaw/wlogout): Logout menu
+- [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland)
+- [`mako`](/emersion/mako): Lightweight Notification Daemon for Wayland
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
-- [`python-pywal`](/dylanaraps/pywal): Amazing color scheme generator
 - [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
-- [`blueberry`](linuxmint/blueberry): GUI Bluetooth manager
-- Polkit (authentication agent)
-  - [`kde-polkit-agent`](/KDE/polkit-kde-agent-1): KDE's polkit service; **Or**
-  - [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent)[AUR]: Hyprland's polkit agent
+- [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): CLI Network manager
+- [`wireplumber`](/PipeWire/wireplumber): Policy manager for pipewire
+
+## AUR Packages
+- [`python-pywal16`](/dylanaraps/pywal)[AUR]: Amazing color scheme generator
+- [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust 🦀 
+- [`eww`](/elkowar/eww)[AUR]: Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
+- [`hyprshot`](/Gustash/Hyprshot)[AUR]: Screenshot tool for Hyprland
+- [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent)[AUR]: Hyprland's polkit agent
+- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils)[AUR]: Hyprland util QT libraries
+- [`jq`](jqlang/jq): jq language cli for JSON
+- [`playerctl`](/altdesktop/playerctl): mpris controller cli
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
-- [`nushell`](/nushell/nushell): The amazing shell that I use everyday
+- [`nushell`](/nushell/nushell): The amazing cross-platform shell powered by Rust and pipes!
 - [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
+- [`spotify-launcher`](/kpcyrd/spotify-launcher): Spotify downloader, so you can have the latest Spotify version!
 - [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
-- [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser that I daily drive (It's still in alpha, expect trouble)
+- [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser based on Firefox that I daily drive!
 - [`clapper`](/rafostar/clapper): simple yet super cool gtk4 media player
 - [`fastfetch`](/fastfetch-cli/fastfetch): a pretty fast fetch made in C, available in a lot of distros
 
