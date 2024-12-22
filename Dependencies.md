@@ -15,16 +15,16 @@
 - [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): CLI Network manager
 - [`wireplumber`](/PipeWire/wireplumber): Policy manager for pipewire
-
-## AUR Packages
-- [`python-pywal16`](/dylanaraps/pywal)[AUR]: Amazing color scheme generator
-- [`anyrun-git`](/anyrun-org/anyrun)[AUR]: Multi-functional and cool Application Launcher made on Rust 🦀 
-- [`eww`](/elkowar/eww)[AUR]: Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
-- [`hyprshot`](/Gustash/Hyprshot)[AUR]: Screenshot tool for Hyprland
-- [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent)[AUR]: Hyprland's polkit agent
-- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils)[AUR]: Hyprland util QT libraries
 - [`jq`](jqlang/jq): jq language cli for JSON
 - [`playerctl`](/altdesktop/playerctl): mpris controller cli
+
+## AUR Packages
+- [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
+- [`anyrun-git`](/anyrun-org/anyrun): Multi-functional and cool Application Launcher made on Rust 🦀 
+- [`eww`](/elkowar/eww): Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
+- [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
+- [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
+- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils): Hyprland util QT libraries
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
