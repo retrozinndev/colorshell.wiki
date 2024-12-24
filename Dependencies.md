@@ -8,6 +8,7 @@
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
+- [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland)
 - [`mako`](/emersion/mako): Lightweight Notification Daemon for Wayland
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
