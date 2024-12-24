@@ -14,10 +14,10 @@
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
 - [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
 - [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager
-- [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): CLI Network manager
 - [`wireplumber`](/PipeWire/wireplumber): Policy manager for pipewire
 - [`jq`](jqlang/jq): jq language cli for JSON
 - [`playerctl`](/altdesktop/playerctl): mpris controller cli
+- [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): Network Managing tool. Enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager`.
 
 ## AUR Packages
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
