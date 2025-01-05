@@ -16,8 +16,4 @@ You can do that by pressing <kbd>SUPER</kbd> + <kbd>V</kbd>, Anyrun menu will po
 You can hover the widget to reveal a quick control that allows to go to previous, play/pause and next media. Also, if you click on the media widget, it opens a stylish floating window to control your media! To close it, just click again in the media widget in the bar.
 
 # ⌨️ Keybindings
-## Opening the Terminal(Kitty)
-You can do so by pressing <kbd>SUPER</kbd> + <kbd>K</kbd>.
-
-## Moving Windows
-You can move windows using <kbd>SUPER</kbd> + <kbd>Shift</kbd> + <kbd>Up/Down/Left/Right</kbd>, to move window to center, <kbd>SUPER</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>. It's also possible to move windows by pressing <kbd>SUPER</kbd> and dragging the window using your mouse.
+See [Wiki/Bindings](https://github.com/retrozinndev/Hyprland-Dots/wiki/Bindings).
