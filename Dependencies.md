@@ -24,14 +24,14 @@
 - [`pactl`](https://gitlab.freedesktop.org/pulseaudio/pulseaudio): Pulse Audio manager
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
 - [`pipewire-pulse`](https://gitlab.freedesktop.org/pipewire/pipewire): Pulse Audio layer for pipewire
+- [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
+- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils): Hyprland util QT libraries
 
 ## AUR Packages
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`anyrun-git`](/anyrun-org/anyrun): Multi-functional and cool Application Launcher made on Rust 🦀 
 - [`eww`](/elkowar/eww): Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
-- [`hyprpolkitagent-git`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
-- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils): Hyprland util QT libraries
 
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
