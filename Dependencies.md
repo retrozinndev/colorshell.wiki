@@ -33,6 +33,13 @@
 - [`eww`](/elkowar/eww): Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 
+## Quick Install
+Before running the command below, ensure you have [paru] installed!
+This is the command to install all of the packages above (works only on Arch Linux!):
+```nushell
+$ paru -Syu --needed hyprland hyprpicker hyprpaper hypridle hyprlock kitty mako cliphist pavucontrol overskride wireplumber jq playerctl networkmanager wf-recorder bluez bluez-utils pactl pipewire pipewire-pulse hyprpolkitagent hyprland-qtutils python-pywal16 anyrun-git eww hyprshot ; sudo systemctl enable NetworkManager
+```
+
 # 🌟 Optional
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
 - [`nushell`](/nushell/nushell): The amazing cross-platform shell powered by Rust and pipes!
