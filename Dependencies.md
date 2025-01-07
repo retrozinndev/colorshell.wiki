@@ -4,7 +4,7 @@
 
 # 📦 Recommended
 
-- [`hyprland`](/hyprwm/Hyprland): Of course, it's the window manager 💀 
+- [`hyprland`](/hyprwm/Hyprland): Of course 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
@@ -18,6 +18,12 @@
 - [`jq`](jqlang/jq): jq language cli for JSON
 - [`playerctl`](/altdesktop/playerctl): mpris controller cli
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): Network Managing tool. Enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager`.
+- [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (used in control center recording tile)
+- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager
+- [`bluez-utils`](https://www.bluez.org/download): bluez manager utilities
+- [`pactl`](https://gitlab.freedesktop.org/pulseaudio/pulseaudio): Pulse Audio manager
+- [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
+- [`pipewire-pulse`](https://gitlab.freedesktop.org/pipewire/pipewire): Pulse Audio layer for pipewire
 
 ## AUR Packages
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
