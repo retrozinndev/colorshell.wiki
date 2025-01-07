@@ -20,7 +20,7 @@ You can quit(close) apps with <kbd>SUPER</kbd> + <kbd>Q</kbd>.
 ### 🚚 Moving Windows
 You can move windows using <kbd>SUPER</kbd> + <kbd>Shift</kbd> + <kbd>Up/Down/Left/Right</kbd>, to move window to center, <kbd>SUPER</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>. It's also possible to move windows by pressing <kbd>SUPER</kbd> and dragging the window using your mouse.
 
-### 🍃 Floating windows(cascade)
+### 🍃 Floating windows(stack)
 To toggle floating mode for the focused(selected) window, press <kbd>SUPER</kbd> + <kbd>F</kbd>.
 
 
