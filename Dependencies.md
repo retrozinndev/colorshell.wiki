@@ -32,12 +32,13 @@
 - [`anyrun-git`](/anyrun-org/anyrun): Multi-functional and cool Application Launcher made on Rust 🦀 
 - [`eww`](/elkowar/eww): Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
+- [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
 
 ## Quick Install
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-$ paru -Syu --needed hyprland hyprpicker hyprpaper hypridle hyprlock kitty mako cliphist pavucontrol overskride wireplumber jq playerctl networkmanager wf-recorder bluez bluez-utils pactl pipewire pipewire-pulse hyprpolkitagent hyprland-qtutils python-pywal16 anyrun-git eww hyprshot ; sudo systemctl enable NetworkManager
+$ paru -Syu --needed hyprland hyprpicker hyprpaper hyprsunset hypridle hyprlock kitty mako cliphist pavucontrol overskride wireplumber jq playerctl networkmanager wf-recorder bluez bluez-utils pactl pipewire pipewire-pulse hyprpolkitagent hyprland-qtutils python-pywal16 anyrun-git eww hyprshot ; sudo systemctl enable NetworkManager
 ```
 
 # 🌟 Optional
