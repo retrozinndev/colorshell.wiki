@@ -1,7 +1,9 @@
 This is the Installation Guide for these dots! Thanks for being interested on it ❤️
 
 ## Installing a Display Manager
-Display Managers are the Login Screen you see when you bootup your Linux machine. If you want to know more, go to the Arch Linux's [Display Manager] Wiki page.
+Display Managers are the Login Screen you see when you bootup your Linux machine. Already have one? Skip to the [next step](#Dependencies)! <br>
+If you want to know more, go to the Arch Linux's [Display Manager] Wiki page.
+
 Some of them are:
 - [sddm](https://wiki.archlinux.org/title/SDDM): QML-based DM, can be styled to your liking.
 - [gdm](https://wiki.archlinux.org/title/GDM): Gnome's Display Manager.
