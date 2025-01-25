@@ -39,3 +39,6 @@ To open the file manager(nautilus, from gnome), press <kbd>SUPER</kbd> +<kbd>E</
 
 ### 🔐 Lock screen
 You can do so by pressing <kbd>SUPER</kbd> + <kbd>L</kbd>, or by clicking the lock icon on top of the notification/control center.
+
+### ❕ More bindings
+You can check more bindings inside the [hypr/bindings.conf](https://github.com/retrozinndev/Hyprland-Dots/blob/ryo/hypr/bindings.conf) file!
