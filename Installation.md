@@ -9,7 +9,7 @@ Some of them are:
 - [gdm](https://wiki.archlinux.org/title/GDM): Gnome's Display Manager.
 - [LightDM](https://wiki.archlinux.org/title/LightDM): Can use various front-ends written in any toolkit. (Description from Arch Wiki)
 
-Choose one of them, install and enable their respective systemd service. I personally use sddm.
+Choose one of them, install and enable their respective systemd service. I'm currently using a terminal display manager, called [lemurs](https://github.com/coastalwhite/lemurs) 🦀 
 
 ## Dependencies
 You'll need to install all the packages listed in [Wiki/Dependencies] for your system before installing these dots, quickly install all of them if you're using an Arch Linux, or Arch-based system, with the command in [Wiki/Dependencies#Quick Install].
