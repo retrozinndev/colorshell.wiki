@@ -45,11 +45,11 @@ $ paru -Syu --needed hyprland hyprpicker hyprpaper hyprsunset hypridle hyprlock 
 - [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
 - [`nushell`](/nushell/nushell): The amazing cross-platform shell powered by Rust and pipes!
 - [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
-- [`spotify-launcher`](/kpcyrd/spotify-launcher): Spotify downloader, so you can have the latest Spotify version!
+- [`spotify-launcher`](/kpcyrd/spotify-launcher): Spotify Client that updates by itself, so you can have the latest Spotify version!
 - [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
 - [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser based on Firefox that I daily drive!
-- [`clapper`](/rafostar/clapper): simple yet super cool gtk4 media player
-- [`fastfetch`](/fastfetch-cli/fastfetch): a pretty fast fetch made in C, available in a lot of distros
+- [`clapper`](/rafostar/clapper): Super pretty gtk4 media player
+- [`fastfetch`](/fastfetch-cli/fastfetch): Very fast system fetch made in C, available for a lot of distros.
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
