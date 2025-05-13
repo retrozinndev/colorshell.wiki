@@ -1,19 +1,102 @@
-> ℹ️ Note: This page is not ready yet. There can be issues and wrong stuff on it.
+# Usage
+Some nice features are included in this shell!
 
-# ✨ Features
-Here are some of the features of my dotfiles repo!
+> [!warning]
+> Wireless Network(Wi-Fi) is not supported yet. Please contribute if you have a
+> Wi-Fi card.
 
-## 🖼️ Changing Wallpaper
-You can do that by pressing <kbd>SUPER</kbd> + <kbd>W</kbd> when the directory `~/wallpapers` contains images. You will be prompted to choose one of them to apply as your wallpaper. You can customize the script that does that with your favorite text editor in `~/.config/hypr/scripts/change-wallpaper.sh`.
+## Changing the Wallpaper
+It's possible to do so by pressing <kbd>SUPER</kbd> + <kbd>W</kbd> or by [opening the control center](#opening-the-control-center) and clicking on the small image button on top.
+Not seeing your wallpapers? Set the environment variable `$WALLPAPERS` in your Hyprland config to your wallpapers directory and press [reload your shell](#reloading-colorshell)!
 
-## 🔔 Opening the Notification/Control Center
-To open the Control Center, you can click on the top-right corner widget that has a bell icon, or you can do this key combination: <kbd>SUPER</kbd> + <kbd>N</kbd>.
+## Don't Disturb
+Want to hide the notification popups? Enable the DND mode by [opening the control center](#opening-the-control-center) and toggling the "Don't Disturb" tile.
 
-## 📋 Clipboard List
-You can do that by pressing <kbd>SUPER</kbd> + <kbd>V</kbd>, Anyrun menu will popup your clipboard, by selecting one of them, it will be copied to your current clipboard, so you can paste previous items anytime. **Cliphist** is necessary to make this work(You can change the clipboard manager used in this command in the `~/.config/hypr/bindings.conf` file).
+## Managing Audio
+### Per-app volume mixer
+To do so, [open the Control Center](#opening-the-control-center) and click on the right-arrow button on the speaker slider.
 
-## ⏯️ Media widget
-You can hover the widget to reveal a quick control that allows to go to previous, play/pause and next media. Also, if you click on the media widget, it opens a stylish floating window to control your media! To close it, just click again in the media widget in the bar.
+### Changing output(speaker)
+You can change the default speaker inside the Audio page, to do so, [open the Control Center](#opening-the-control-center) and click on the right-arrow button on the speaker volume slider. There's a device list there.
 
-# ⌨️ Keybindings
-See [Wiki/Bindings](https://github.com/retrozinndev/Hyprland-Dots/wiki/Bindings).
+### Changing input(microphone)
+You can change the default microphone inside the Microphone page. [Open the Control Center](#opening-the-control-center) and click on the right-arrow button on the microphone volume slider. There's a device list there.
+
+
+## Screen Recording
+You can start recording your screen by clicking the "Screen Recording" tile in the [Control Center](#opening-the-control-center). Stop it by clicking in the top bar screen-recording timer or by clicking in the screen recording tile again.
+
+## Night Light and Gamma Control
+[Open the Control Center](#opening-the-control-center), click on the "more" button on the "Night Light" tile, there you can control the Night Light temperature and gamma. (These settings are saved on shutdown)
+
+## Managing Bluetooth
+[Open the Control Center](#opening-the-control-center) and click on the more(right-arrow) at the right side of the Bluetooth Tile.
+
+### Adding new Devices
+Click on the spinning arrow button inside the Bluetooth page to enable device discovery, 
+wait for your new device to show up and click on it.
+
+### Remove a device
+In the bluetooth page, click on the 'x' button of the desired device.
+
+
+## Reloading colorshell
+This will reload the entire shell! You can do that by pressing <kbd>SUPER</kbd> + <kbd>F7</kbd> OR by running `astal reload` on your [terminal](#opening-the-terminal).
+
+## Opening the Terminal
+The default terminal is `kitty`, you can start it by pressing <kbd>SUPER</kbd> + <kbd>K</kbd>
+
+## Opening the Control Center
+You can click in the top-right button in the top bar, or via key combination: <kbd>SUPER</kbd> + <kbd>N</kbd>
+
+## Opening the Date/Media Window
+You can do so by pressing <kbd>SUPER</kbd> + <kbd>M</kbd>
+
+## Searching your apps
+Click the four-squares icon on the top bar to open the full-screen app search. You can close it by pressing the <kbd>Esc</kbd>(Escape) key, or by clicking outside of it.
+Want to do it in a quicker way? Open the [multi-functional runner](#opening-the-runner) and search for your applications right-away!
+
+## Opening the Runner
+Colorshell's Runner has a lot of built-in functions! You can start it by pressing <kbd>SUPER</kbd> + <kbd>SPACE</kbd>
+
+### Searching your Applications
+Just open the runner and start typing the application name you want to find! 
+If it's not the first option, scroll through the results by using the arrow keys.
+
+### Running shell commands
+Yes, it's possible to do that here as well! Run any shell commands directly from runner by adding the `!` prefix.<br>
+> [!tip]
+> Add a second `!` to show the command output on a notification!
+
+### Selecting wallpaper
+You can select image files to apply as wallpapers inside the runner too! The default wallpapers directory is `~/wallpapers`. You can set it to your preference by setting the `WALLPAPERS` environment variable in Hyprland.
+Add the `#`(hashtag) prefix to your wallpaper search, or press <kbd>SUPER</kbd> + <kbd>W</kbd>
+
+### Clipboard History
+This one's very useful! You can search through your history by adding `>` as a prefix, or better, by pressing <kbd>SUPER</kbd> + <kbd>V</kbd>
+
+### Controlling media
+You can quickly control the currently-playing media by adding the `:` prefix.
+
+### Search the web
+Quickly start a search in the web by adding `?` as a prefix to your search.
+
+
+## Quick-lock
+You can quickly lock access to your user by pressing <kbd>SUPER</kbd> + <kbd>L</kbd> OR by clicking the lock button on control center.
+
+## Controlling windows
+### Toggle floating
+To make the current window float(removes the window from tiling), press <kbd>SUPER</kbd> + <kbd>F</kbd>
+
+### Changing focus
+Change focus from window to window by pressing <kbd>SUPER</kbd> + Arrow Keys(direction).
+
+### Moving
+You can do that by pressing <kbd>SUPER</kbd> + <kbd>Shift</kbd> + Arrow Keys(direction).
+
+### Toggling tiling orientation
+Toggle the Tiling orientation by pressing <kbd>SUPER</kbd> + <kbd>J</kbd>
+
+### Pseudo-tiling
+Toggle pseudo-tiling for the current window by pressing <kbd>SUPER</kbd> + <kbd>P</kbd>
