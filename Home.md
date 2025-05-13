@@ -1,21 +1,20 @@
-# Retrozinndev's dotfiles Wiki
+# Colorshell wiki
 
-Welcome to my dotfiles Wiki! Here you'll find some extra information, tips and usage of my dotfiles. ❤️ 
+Welcome to the Colorshell wiki! Here you'll find some extra information and usage tips for the shell. ❤️ 
 
 ### Table of Contents
-<p> Use this table to navigate through the Wiki.</p>
 
 | Page | Description |
 | :-: | :-: |
-| [Installation] | Dotfiles installation guide |
-| [Dependencies] | Hyprland dotfiles dependencies that makes it work correctly |
+| [Installation] | Colorshell installation guide |
+| [Dependencies] | Shell's dependencies to allow it work correctly |
 | [Usage] | See which are the features and how they work |
-| [Bindings] | See keyboard bindings before using these dots |
-| [Tips and Tricks] | Contains some tips and tricks on using Hyprland with my dotfiles |
+| [Bindings] | See default keyboard bindings |
+| [Tips and Tricks] | Some tricks you'll like to know about using this shell |
 
 <!-- Pages -->
-[installation]: /retrozinndev/Hyprland-Dots/wiki/Installation
-[usage]: /retrozinndev/Hyprland-Dots/wiki/Usage
-[dependencies]: /retrozinndev/Hyprland-Dots/wiki/Dependencies
+[installation]: /retrozinndev/colorshell/wiki/Installation
+[usage]: /retrozinndev/colorshell/wiki/Usage
+[dependencies]: /retrozinndev/colorshell/wiki/Dependencies
 [bindings]: /retrozinndev/Hyprland-Dots/wiki/Bindings
 [tips and tricks]: /retrozinndev/Hyprland-Dots/wiki/Tips-and-Tricks
