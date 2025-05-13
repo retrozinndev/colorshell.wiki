@@ -8,8 +8,7 @@ Welcome to the Colorshell wiki! Here you'll find some extra information and usag
 | :-: | :-: |
 | [Installation] | Colorshell installation guide |
 | [Dependencies] | Shell's dependencies to allow it work correctly |
-| [Usage] | See which are the features and how they work |
-| [Bindings] | See default keyboard bindings |
+| [Usage] | See which are the key features and how to use them |
 | [Tips and Tricks] | Some tricks you'll like to know about using this shell |
 
 <!-- Pages -->
