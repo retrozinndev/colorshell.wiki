@@ -1,7 +1,7 @@
 
 Welcome to the Colorshell wiki! Here you'll find some extra information and usage tips for the shell. ❤️ 
-
-### Table of Contents
+<br><br>
+**Table of Contents**
 
 | Page | Description |
 | :-: | :-: |
