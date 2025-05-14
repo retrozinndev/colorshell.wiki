@@ -35,7 +35,7 @@ sudo systemctl enable NetworkManager
 - [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
 - [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager - "More settings" in the bluetooth page
 - [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (for screen recording in control center)
-- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager (
+- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
