@@ -1,3 +1,3 @@
-**like colorshell?** Consider [paying me a coffee] if you can ❤️
+**like colorshell?** consider [paying me a coffee] if you can ❤️
 
 [paying me a coffee]: https://ko-fi.com/retrozinndev
