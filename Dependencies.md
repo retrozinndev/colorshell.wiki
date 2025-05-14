@@ -1,8 +1,7 @@
 > ℹ️ **Notice**: package names that are listed below are from the **Arch Linux** repos. Some can also have the **same name in your distro's package repo**, but others may not. You can check which packages are available for your distro **before applying the dotfiles** (you can build any if needed);
 
-> 💡 **Tip for Arch Users**: packages with the [AUR] tag after it's name are only available inside the Arch Linux User Repository.
 
-# 📦 Recommended
+# 📦 Needed Packages
 
 - [`hyprland`](/hyprwm/Hyprland): Of course 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
@@ -10,27 +9,17 @@
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland)
-- [`mako`](/emersion/mako): Lightweight Notification Daemon for Wayland
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
-- [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
-- [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager
 - [`wireplumber`](/PipeWire/wireplumber): Policy manager for pipewire
-- [`jq`](jqlang/jq): jq language cli for JSON
-- [`playerctl`](/altdesktop/playerctl): mpris controller cli
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): Network Managing tool. Enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager`.
-- [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (used in control center recording tile)
-- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager
-- [`bluez-utils`](https://www.bluez.org/download): bluez manager utilities
-- [`pactl`](https://gitlab.freedesktop.org/pulseaudio/pulseaudio): Pulse Audio manager
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
-- [`pipewire-pulse`](https://gitlab.freedesktop.org/pipewire/pipewire): Pulse Audio layer for pipewire
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
 - [`hyprland-qtutils`](/hyprwm/hyprland-qtutils): Hyprland util QT libraries
-
-## AUR Packages
+- [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
+- [`typescript`](/microsoft/typescript): the TypeScript compiler
+- [`aylurs-gtk-shell`](/Aylur/ags): cli to run the shell code
+- [`libastal-meta`](/Aylur/astal): astal libraries
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
-- [`anyrun-git`](/anyrun-org/anyrun): Multi-functional and cool Application Launcher made on Rust 🦀 
-- [`eww`](/elkowar/eww): Elkowar's Wacky Widgets, the gtk widget system used to make the interface you see in this dots!
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
 
@@ -38,18 +27,15 @@
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-$ paru -Syu --needed hyprland hyprpicker hyprpaper hyprsunset hypridle hyprlock kitty mako cliphist pavucontrol overskride wireplumber jq playerctl networkmanager wf-recorder bluez bluez-utils pactl pipewire pipewire-pulse hyprpolkitagent hyprland-qtutils python-pywal16 anyrun-git eww hyprshot ; sudo systemctl enable NetworkManager
+paru -Syu --needed hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
+sudo systemctl enable NetworkManager
 ```
 
 # 🌟 Optional
-- [`nvim`](/neovim/neovim): The best text editor(You can see my dotfiles for nvim [here](/retrozinndev/nvim-conf.lua))
-- [`nushell`](/nushell/nushell): The amazing cross-platform shell powered by Rust and pipes!
-- [`spotube-bin`](/KRTirtho/spotube)[AUR]: Amazing alternative client to Spotify that uses YouTube API to play music.
-- [`spotify-launcher`](/kpcyrd/spotify-launcher): Spotify Client that updates by itself, so you can have the latest Spotify version!
-- [`vesktop-bin`](/vencord/vesktop)[AUR]: Cutest alternative for the Discord client :3(supports Wayland Screen sharing).
-- [`zen-browser-bin`](zen-browser/desktop)[AUR]: Super cool web browser based on Firefox that I daily drive!
-- [`clapper`](/rafostar/clapper): Super pretty gtk4 media player
-- [`fastfetch`](/fastfetch-cli/fastfetch): Very fast system fetch made in C, available for a lot of distros.
+- [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
+- [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager - "More settings" in the bluetooth page
+- [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (for screen recording in control center)
+- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager (
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
