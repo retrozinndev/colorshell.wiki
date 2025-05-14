@@ -1,3 +1,3 @@
-**Like my Dotfiles**? Consider [paying me a coffee] if you can ❤️
+**like colorshell?** Consider [paying me a coffee] if you can ❤️
 
 [paying me a coffee]: https://ko-fi.com/retrozinndev
