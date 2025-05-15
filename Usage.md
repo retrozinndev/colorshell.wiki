@@ -60,11 +60,13 @@ Click the four-squares icon on the top bar to open the full-screen app search. Y
 Want to do it in a quicker way? Open the [multi-functional runner](#opening-the-runner) and search for your applications right-away!
 
 ## Opening the Runner
-Colorshell's Runner has a lot of built-in functions! You can start it by pressing <kbd>SUPER</kbd> + <kbd>SPACE</kbd>
+Colorshell's Runner has a lot of built-in functions! 
+You can start it by pressing <kbd>SUPER</kbd> + <kbd>SPACE</kbd>
 
-### Searching your Applications
+### Search your Applications
 Just open the runner and start typing the application name you want to find! 
-If it's not the first option, scroll through the results by using the arrow keys.
+If it's not the first option, scroll through the results by using the arrow keys, then 
+press <kbd>Enter</kbd>/<kbd>Return</kbd> to start the application.
 
 ### Running shell commands
 Yes, it's possible to do that here as well! Run any shell commands directly from runner by adding the `!` prefix.<br>
