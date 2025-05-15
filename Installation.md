@@ -5,11 +5,11 @@ Display Managers are the Login Screen you see when you bootup your GNU/Linux OS.
 If you want to know more, go to the Arch Linux's [Display Manager] Wiki page.
 
 Some of them are:
-- [sddm](https://wiki.archlinux.org/title/SDDM): QML-based DM, can be styled to your liking.
+- [sddm](https://wiki.archlinux.org/title/SDDM) **(recommended)**: QML-based DM, can be styled to your liking.
 - [gdm](https://wiki.archlinux.org/title/GDM): Gnome's Display Manager.
 - [lightdm](https://wiki.archlinux.org/title/LightDM): Can use various front-ends written in any toolkit. (from Arch Wiki)
 
-Choose one of them, install and enable their respective systemd service. SDDM is recommended.
+Choose one of them, install and enable their respective systemd service.
 
 ## Dependencies
 You'll need to install all the packages listed in [Wiki/Dependencies] for your system before installing colorshell, quickly install all of them if you're using an Arch Linux, or an Arch-based system, with the command available in [Wiki/Dependencies#Quick Install].
