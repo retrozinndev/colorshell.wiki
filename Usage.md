@@ -9,6 +9,9 @@ Explains how to use some of the nice features included in this shell.
 It's possible to do so by pressing <kbd>SUPER</kbd> + <kbd>W</kbd> or by [opening the control center](#opening-the-control-center) and clicking on the small image button on top.
 Not seeing your wallpapers? Set the environment variable `$WALLPAPERS` in your Hyprland config to your wallpapers directory and press [reload your shell](#reloading-colorshell)!
 
+## Taking a Screenshot
+You can do that by simply pressing <kbd>SUPER</kbd> + <kbd>Print</kbd> OR select a specific region by only pressing <kbd>Print</kbd>
+
 ## Don't Disturb
 Want to hide the notification popups? Enable the DND mode by [opening the control center](#opening-the-control-center) and toggling the "Don't Disturb" tile.
 
