@@ -1,5 +1,4 @@
-# Usage
-Explains how to use some of the nice features included in this shell.
+This page explains how to use some of the nice features included in this shell.
 
 > [!warning]
 > Wireless Network(Wi-Fi) is not supported yet. Please contribute if you have a
