@@ -14,5 +14,4 @@ Welcome to the Colorshell wiki! Here you'll find some extra information and usag
 [installation]: /retrozinndev/colorshell/wiki/Installation
 [usage]: /retrozinndev/colorshell/wiki/Usage
 [dependencies]: /retrozinndev/colorshell/wiki/Dependencies
-[bindings]: /retrozinndev/Hyprland-Dots/wiki/Bindings
-[tips and tricks]: /retrozinndev/Hyprland-Dots/wiki/Tips-and-Tricks
+[tips and tricks]: /retrozinndev/colorshell/wiki/Tips-and-Tricks
