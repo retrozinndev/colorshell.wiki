@@ -15,11 +15,10 @@ Choose one of them, install and enable their respective systemd service.
 You'll need to install all the packages listed in [Wiki/Dependencies] for your system before installing colorshell, quickly install all of them if you're using an Arch Linux, or an Arch-based system, with the command available in [Wiki/Dependencies#Quick Install].
 
 ## Installing the Shell
-Now you can start the installation! Please run the following commands:
+Now you can start the installation! Now, run:
 ```nushell
-git clone https://github.com/retrozinndev/colorshell.git # clone the shell repository
-cd ./colorshell # enters the shell source directory
-sh ./install.sh # installs the shell
+git clone https://github.com/retrozinndev/colorshell.git
+cd ./colorshell && sh ./install.sh 
 ```
 ...and you're done! Now, just restart your Hyprland session(or start a new one if you're using tty) and enjoy! I Hope you like it :D <br>
 If you find any bug or have a suggestion, share it on the [issues] page! I appreciate that :)
