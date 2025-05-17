@@ -41,7 +41,7 @@ sudo systemctl enable NetworkManager
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
 ## 💡 Tips
-If you can't find a package, that is listed here, in your package manager, here are some tips to get it your distro!
+If you can't find one of the listed packages in your package manager, here are some tips to get it for your distro!
 
 ### <img alt="logo" src="https://upload.wikimedia.org/wikipedia/commons/4/41/Fedora_icon_%282021%29.svg" width=18> Fedora
 On Fedora, if the package is not available through [dnf], you can try searching in [copr](Fedora's community repos). But remember to get a trustful one! Or you can try building your own package if you have time to do so, it would be amazing to the distro community!
