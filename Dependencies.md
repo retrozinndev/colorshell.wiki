@@ -20,6 +20,7 @@
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
 - [`aylurs-gtk-shell`](/Aylur/ags): cli to run the shell code
 - [`libastal-meta`](/Aylur/astal): astal libraries
+- [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols only font(for the shell icons)
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
@@ -28,7 +29,7 @@
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-paru -Syu --needed git hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
+paru -Syu --needed git ttf-nerd-fonts-symbols-mono hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
 sudo systemctl enable --now NetworkManager
 ```
 
