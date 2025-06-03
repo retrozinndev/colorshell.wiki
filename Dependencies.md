@@ -20,7 +20,7 @@
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
 - [`aylurs-gtk-shell`](/Aylur/ags): cli to run the shell code
 - [`libastal-meta`](/Aylur/astal): astal libraries
-- [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols only font(for the shell icons)
+- [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols-only font(for the shell icons)
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
