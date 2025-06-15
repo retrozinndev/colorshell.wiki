@@ -6,7 +6,7 @@
 - [`hyprland`](/hyprwm/Hyprland): Of course 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
-- [`uwsm`](): the universal wayland session manager, official way to use Hyprland
+- [`uwsm`](/Vladimir-csp/uwsm): the universal wayland session manager, official way to use Hyprland
 - [`git`](/git/git): version control system, used on the shell
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
