@@ -11,6 +11,7 @@
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland)
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
+- [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols-only font(for some icon glyphs)
 - [`wireplumber`](/PipeWire/wireplumber): Policy manager for pipewire
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): Network Managing tool. Enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager`.
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
