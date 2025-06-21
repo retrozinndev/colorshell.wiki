@@ -6,7 +6,6 @@
 - [`hyprland`](/hyprwm/Hyprland): Of course 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
-- [`uwsm`](/Vladimir-csp/uwsm): the universal wayland session manager, official way to use Hyprland
 - [`git`](/git/git): version control system, used on the shell
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
@@ -34,6 +33,7 @@ sudo systemctl enable --now NetworkManager
 ```
 
 # 🌟 Optional
+- [`uwsm`](/Vladimir-csp/uwsm): the universal wayland session manager, recommended way to start Hyprland
 - [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
 - [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager - "More settings" in the bluetooth page
 - [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (for screen recording in control center)
