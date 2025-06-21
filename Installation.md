@@ -20,8 +20,26 @@ Now you can start the installation! Now, run:
 git clone https://github.com/retrozinndev/colorshell.git
 cd ./colorshell && sh ./install.sh 
 ```
-...and you're done! Now, just restart your Hyprland session(or start a new one if you're using tty) and enjoy! I Hope you like it :D <br>
-If you find any bug or have a suggestion, share it on the [issues] page! I appreciate that :)
+...and you're done installing! Now, proceed to the [next step](#starting-hyprland).
+
+## Starting Hyprland
+The recommended way to start Hyprland is by using UWSM(Universal Wayland Session Manager). If you installed a [Display Manager], select the `Hyprland (uwsm-managed)` session in the sessions list. Or, if you don't want to use Hyprland with UWSM, just use the regular session.
+Not using a Display Manager? You can add to your user profile:
+
+With UWSM:
+```bash
+if uwsm may-start && uwsm select; then
+    uwsm start default
+fi
+```
+No UWSM:
+```bash
+Hyprland
+```
+
+If you want an official guide, follow [Systemd Startup](https://wiki.hypr.land/Useful-Utilities/Systemd-start) in the Hyprland Wiki.
+
+That's just it! Now you can enjoy colorshell in your system!! If you run into an issue, consider creating a new issue in the [Issues] page, thanks for using colorshell! ❤️ 
 
 <!-- Wiki pages -->
 [Wiki/Dependencies]: /retrozinndev/colorshell/wiki/Dependencies
