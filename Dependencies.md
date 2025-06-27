@@ -8,6 +8,7 @@
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`git`](/git/git): version control system, used on the shell
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
+- [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): Terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland)
 - [`cliphist`](/sentriz/cliphist): Clipboard manager
@@ -29,7 +30,7 @@
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-paru -Syu --needed git ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
+paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
 sudo systemctl enable --now NetworkManager
 ```
 
