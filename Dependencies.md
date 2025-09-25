@@ -22,6 +22,7 @@
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
 - [`aylurs-gtk-shell`](/Aylur/ags): cli to run the shell code
 - [`libastal-meta`](/Aylur/astal): astal libraries
+- [`dart-sass`](/sass/dart-sass): compile the sass stylesheets
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
