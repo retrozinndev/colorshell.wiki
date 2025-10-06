@@ -17,7 +17,7 @@ You'll need to install all the packages listed in [Wiki/Dependencies] for your s
 ## Installing the Shell
 Now you can start the installation! Run:
 ```nushell
-git clone https://github.com/retrozinndev/colorshell.git
+git clone --recurse-submodules https://github.com/retrozinndev/colorshell.git
 cd ./colorshell ; sh ./install.sh 
 ```
 ...and you're done installing! Now, proceed to the [next step](#starting-hyprland).
