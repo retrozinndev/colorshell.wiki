@@ -43,7 +43,7 @@ In the bluetooth page, click on the 'x' button of the desired device.
 
 
 ## Reloading colorshell
-This will reload the entire shell! You can do that by pressing <kbd>SUPER</kbd> + <kbd>F7</kbd> OR by running `astal reload` on your [terminal](#opening-the-terminal).
+This will reload the entire shell! You can do that by pressing <kbd>SUPER</kbd> + <kbd>F7</kbd> OR by running `colorshell reload` on your [terminal](#opening-the-terminal).
 
 ## Opening the Terminal
 The default terminal is `kitty`, you can start it by pressing <kbd>SUPER</kbd> + <kbd>K</kbd>
