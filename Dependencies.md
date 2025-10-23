@@ -6,7 +6,7 @@
 - [`hyprland`](/hyprwm/Hyprland): Of course 💀 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
-- [`git`](/git/git): version control system, used on the shell
+- [`git`](/git/git): version control system, used in the installation(you probably don't want to remove it after)
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
@@ -17,12 +17,11 @@
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): Network Managing tool. Enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager`.
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
-- [`hyprland-qtutils`](/hyprwm/hyprland-qtutils): Hyprland util QT libraries
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
-- [`aylurs-gtk-shell`](/Aylur/ags): cli to run the shell code
-- [`libastal-meta`](/Aylur/astal): astal libraries
-- [`dart-sass`](/sass/dart-sass): compile the sass stylesheets
+- [`aylurs-gtk-shell`](/Aylur/ags): cli to compile colorshell
+- [`libastal-meta`](/Aylur/astal): astal libraries(bluetooth, network, mpris...)
+- [`dart-sass`](/sass/dart-sass): compile the sass stylesheets(it's needed at runtime)
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
@@ -31,16 +30,15 @@
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset bluez bluez-utils wf-recorder overskride
+paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire hyprpolkitagent hyprland-qtutils gjs typescript aylurs-gtk-shell libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride
 sudo systemctl enable --now NetworkManager
 ```
 
 # 🌟 Optional
 - [`uwsm`](/Vladimir-csp/uwsm): the universal wayland session manager, recommended way to start Hyprland
-- [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): GUI volume manager
-- [`overskride`](/kaii-lb/overskride): GTK4 Bluetooth manager - "More settings" in the bluetooth page
-- [`wf-recorder`](/ammen99/wf-recorder): amazing screen recorder! (for screen recording in control center)
-- [`bluez`](https://www.bluez.org/download): bluez bluetooth manager
+- [`pavucontrol`](https://freedesktop.org/software/pulseaudio/pavucontrol/): dedicated volume manager app
+- [`overskride`](/kaii-lb/overskride): dedicated bluetooth app
+- [`wf-recorder`](/ammen99/wf-recorder): screen recording(needed for the recording feature in the shell)
 
 <p>You can install all of them with your distro's package manager, or build them yourself if needed. Click the package name to go to their official source code.</p>
 
