@@ -19,7 +19,7 @@
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
-- [`aylurs-gtk-shell`](/Aylur/ags): cli to compile colorshell
+- [`aylurs-gtk-shell-git`](/Aylur/ags): cli to compile colorshell
 - [`libastal-meta`](/Aylur/astal): astal libraries(bluetooth, network, mpris...)
 - [`dart-sass`](/sass/dart-sass): compile the sass stylesheets(it's needed at runtime)
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
