@@ -3,7 +3,7 @@
 
 # 📦 Needed Packages
 
-- [`hyprland`](/hyprwm/Hyprland): Of course 💀 
+- [`hyprland`](/hyprwm/Hyprland): Of course 😝 
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`git`](/git/git): version control system, used in the installation(you probably don't want to remove it after)
