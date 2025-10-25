@@ -25,6 +25,7 @@
 - [`python-pywal16`](/dylanaraps/pywal): Amazing color scheme generator
 - [`hyprshot`](/Gustash/Hyprshot): Screenshot tool for Hyprland
 - [`hyprsunset`](/hyprwm/hyprsunset): Night Light for Hyprland
+- [`pnpm`](/pnpm/pnpm): package manager for node, used in compile-time
 
 ## Quick Install
 Before running the command below, ensure you have [paru] installed!
