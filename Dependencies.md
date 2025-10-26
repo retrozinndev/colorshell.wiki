@@ -19,6 +19,7 @@
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): Hyprland's polkit agent
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
+- [`ibus`](/ibus/ibus): input bus, allows composing special characters in linux apps(GTK4 now needs this for accents and special character composing)
 - [`aylurs-gtk-shell-git`](/Aylur/ags): cli to compile colorshell
 - [`libastal-meta`](/Aylur/astal): astal libraries(bluetooth, network, mpris...)
 - [`dart-sass`](/sass/dart-sass): compile the sass stylesheets(it's needed at runtime)
