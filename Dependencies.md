@@ -31,8 +31,8 @@
 - [`pnpm`](/pnpm/pnpm): package manager for node, used at compile-time
 
 ## Quick Install
-Before running the command below, ensure you have [paru] installed, or replace it with your preferred one of the [AUR helpers].
-This is the command to install all of the packages above (works only with Arch Linux/Arch-based distro!):
+Before running the command below, ensure you have [paru] installed, or replace it with your preferred one of the [AUR helpers]. <br>
+This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
 paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire ibus hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
