@@ -7,6 +7,7 @@
 - [`hypridle`](/hyprwm/hypridle): Idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): Lock screen for Hyprland
 - [`git`](/git/git): version control system, used in the installation(you probably don't want to remove it after)
+- [`jq`](/jqlang/jq): json interpreter, used in the installation process and update script(you should not remove it after installation)
 - [`hyprpaper`](/hyprwm/hyprpaper): Wallpapers for Hyprland
 - [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
 - [`hyprpicker`](/hyprwm/hyprpicker): Color Picker for Hyprland
@@ -32,7 +33,7 @@
 Before running the command below, ensure you have [paru] installed!
 This is the command to install all of the packages above (works only on Arch Linux!):
 ```nushell
-paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire ibus hyprpolkitagent hyprland-qtutils pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
+paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire ibus hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
 ```
 
