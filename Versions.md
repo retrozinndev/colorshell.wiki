@@ -7,7 +7,7 @@ But only the latest version(`ryo`) is maintained.
 | [`kita`] | The previous to `ryo`, uses AGS v2 instead of the latest(use it if you don't have AGS v3 available) |
 | [`bocchi`] | Elkowar's Wacky Widgets version, it wasn't that good honestly |
 | [`ijichi`] | An early version that used waybar, swaync and anyrun |
-| [`nijika`] | Super-duper early version, I was at the start of the journey of ricing 😜 |
+| [`nijika`] | Super-duper early version, I was at the start of the ricing journey 😜 |
 
 
 [`ryo`]: https://github.com/retrozinndev/colorshell
