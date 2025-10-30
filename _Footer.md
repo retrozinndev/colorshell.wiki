@@ -1,5 +1,7 @@
 If you like colorshell, please consider **[donating]**, so you can help me keep it up ❤️
 
+---
+
 <sup>colorshell is a project made by [retrozinndev], licensed under [BSD-3-Clause].</sup>
 
 
