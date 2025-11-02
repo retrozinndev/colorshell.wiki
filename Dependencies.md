@@ -14,6 +14,7 @@
 - [`hyprpicker`](/hyprwm/hyprpicker): color picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland in the first time)
 - [`cliphist`](/sentriz/cliphist): clipboard manager
+- [`socat`](https://repo.or.cz/socat.git): socket communication support for the shell(makes CLI calls faster)
 - [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols-only font(for some icon glyphs)
 - [`wireplumber`](/PipeWire/wireplumber): policy manager for pipewire
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): network managing tool. enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager` for the network to work correctly.
@@ -34,7 +35,7 @@
 Before running the command below, ensure you have [paru] installed, or replace it with your preferred one of the [AUR helpers]. <br>
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
-paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper hyprpicker kitty cliphist wireplumber networkmanager pipewire ibus hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
+paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire ibus hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
 ```
 
