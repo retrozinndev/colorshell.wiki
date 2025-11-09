@@ -15,7 +15,8 @@ Choose one of them, install and enable their respective systemd service.
 You'll need to install all the packages listed in [Wiki/Dependencies] for your system before installing colorshell, quickly install all of them if you're using an Arch Linux, or an Arch-based system, with the command available in [Wiki/Dependencies#Quick Install].
 
 ## Installing the Shell
-Now you can start the installation! You can both run:
+Now you can start the installation! If you're using NixOS, you can jump to [Installing on Nix](#installing-on-nix).
+You can both run:
 ```zsh
 bash -c "bash <(curl -s https://raw.githubusercontent.com/retrozinndev/colorshell/refs/heads/ryo/install.sh)"
 ```
@@ -24,6 +25,13 @@ Or use a less-_URLed_ version:
 git clone https://github.com/retrozinndev/colorshell && cd colorshell && bash ./install.sh
 ```
 ...and you're done installing! Now, proceed to the [next step](#starting-hyprland).
+
+### Installing on Nix
+You can install colorshell as you would install any flake, simple as that! (thanks to [**@conroy-cheers**](/conroy-cheers))
+
+```zsh
+nix profile install "github:retrozinndev/colorshell/ryo"
+```
 
 ## Starting Hyprland
 The recommended way to start Hyprland is by using UWSM(Universal Wayland Session Manager). If you installed a [Display Manager], select the `Hyprland (uwsm-managed)` session in the sessions list. Or, if you don't want to use Hyprland with UWSM, just use the regular session.
