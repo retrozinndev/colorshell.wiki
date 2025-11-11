@@ -15,7 +15,7 @@ Choose one of them, install and enable their respective systemd service.
 You'll need to install all the packages listed in [Wiki/Dependencies] for your system before installing colorshell, quickly install all of them if you're using an Arch Linux, or an Arch-based system, with the command available in [Wiki/Dependencies#Quick Install].
 
 ## Installing the Shell
-Now you can start the installation! If you're using NixOS, you can jump to [Installing on Nix](#installing-on-nix).
+Now you can start the installation! If you're using NixOS, you can jump to [Installing on Nix](#installing-on-nix). <br>
 You can both run:
 ```zsh
 bash -c "bash <(curl -s https://raw.githubusercontent.com/retrozinndev/colorshell/refs/heads/ryo/install.sh)"
