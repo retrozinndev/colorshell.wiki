@@ -34,7 +34,10 @@ nix profile install "github:retrozinndev/colorshell/ryo"
 ```
 
 ## Starting Hyprland
-The recommended way to start Hyprland is by using UWSM(Universal Wayland Session Manager). If you installed a [Display Manager], select the `Hyprland (uwsm-managed)` session in the sessions list. Or, if you don't want to use Hyprland with UWSM, just use the regular session.
+The recommended way was to start Hyprland by using UWSM(Universal Wayland Session Manager), but vaxry decided to not recommend it anymore, due to some issues. 
+But, if you would like to use UWSM: If you installed a [Display Manager], select the `Hyprland (uwsm-managed)` session in the sessions list. 
+
+Or, if you don't want to use Hyprland with UWSM, just use the regular session.
 Not using a Display Manager? You can add to your user profile:
 
 With UWSM:
@@ -50,7 +53,8 @@ Hyprland
 
 If you want an official guide, follow [Systemd Startup](https://wiki.hypr.land/Useful-Utilities/Systemd-start) in the Hyprland Wiki.
 
-That's just it, now you can enjoy colorshell in your system!! If you run into an issue, consider creating a new issue in the [Issues] page, thanks for using colorshell! ❤️ 
+That's just it, now you can enjoy colorshell in your system!! If you run into an issue, consider creating a new issue in the [Issues] page.
+<br>Thank you so much for using colorshell! ❤️ 
 
 <!-- Wiki pages -->
 [Wiki/Dependencies]: /retrozinndev/colorshell/wiki/Dependencies
