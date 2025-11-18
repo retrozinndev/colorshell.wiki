@@ -19,9 +19,10 @@
 - [`ttf-nerd-fonts-symbols-mono`](ryanoasis/nerd-fonts): nerd font symbols-only font(for some icon glyphs)
 - [`wireplumber`](/PipeWire/wireplumber): policy manager for pipewire
 - [`glycin`](https://gitlab.gnome.org/GNOME/glycin): image processing library (used in wallpapers plugin)
+- [`glycin-gtk4`](https://gitlab.gnome.org/GNOME/glycin): library that better integrates glycin with gtk4
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): network managing tool. enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager` for the network to work correctly.
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
-- [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): polkit agent for Hyprland
+- [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): polkit agent for Hyprland (if it's not working, use [`polkit-gnome`](https://gitlab.gnome.org/Archive/policykit-gnome))
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
 - [`typescript`](/microsoft/typescript): the TypeScript compiler
 - [`ibus`](/ibus/ibus): input bus, allows composing special characters in linux apps(GTK4 now needs this for accents and special character composing)
@@ -37,7 +38,7 @@
 Before running the command below, ensure you have [paru] installed, or replace it with your preferred one of the [AUR helpers]. <br>
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
-paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire glycin ibus procps-ng hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
+paru -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire glycin glycin-gtk4 ibus procps-ng hyprpolkitagent hyprland-qtutils jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
 ```
 
