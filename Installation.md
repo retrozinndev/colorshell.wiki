@@ -30,7 +30,7 @@ git clone https://github.com/retrozinndev/colorshell && cd colorshell && bash ./
 You can install colorshell as you would install any flake, simple as that! (thanks to [**@conroy-cheers**](/conroy-cheers))
 
 ```zsh
-nix profile install "github:retrozinndev/colorshell/ryo"
+nix profile add "github:retrozinndev/colorshell/ryo"
 ```
 
 ## Starting Hyprland
