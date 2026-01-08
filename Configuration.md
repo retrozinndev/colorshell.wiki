@@ -50,7 +50,7 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 
 > [!note]
 > Property names and locations are subject to change, so keep an eye on [breaking changes]! <br>
-> (You can also subscribe to the issue to receive notifications)
+> (You can also subscribe to the issue to receive notifications about them on GitHub)
 
 ### `notifications`
 - Type: `object`
