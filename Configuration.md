@@ -1,8 +1,4 @@
-> [!warning]
-> Not yet documented.
-
-This page is a documentation for colorshell's configuration file.
-You can find it in `XDG_CONFIG_HOME/colorshell/config.json`.
+This page is a documentation for colorshell's configuration file, located on `XDG_CONFIG_HOME/colorshell/config.json`.
 
 ## Example Configuration
 Usually, colorshell will write a default config if it doesn't exist in your user config directory: `XDG_CONFIG_HOME/colorshell/config.json` or `~/.config/colorshell/config.json`.
