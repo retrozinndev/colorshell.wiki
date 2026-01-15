@@ -31,6 +31,23 @@ You can start recording your screen by clicking the "Screen Recording" tile in t
 ## Night Light and Gamma Control
 [Open the Control Center](#opening-the-control-center), click on the "more" button on the "Night Light" tile, there you can control the Night Light temperature and gamma. (These settings are saved on shutdown)
 
+## Creating command aliases
+colorshell supports creating command aliases, so you can change it from the config file and it will work everywhere!
+Just add an item to the `"aliases"` part in your config with the name and command you want to execute, then you can run it anywhere with `colorshell run %alias_name`, where `alias_name` is the name of the alias you chose.
+Example:
+```jsonc
+"aliases": {
+    "hello": "echo 'hello world!'"
+}
+```
+```bash
+$ colorshell run %hello
+
+hello world!
+```
+
+Learn more on [Configuration#aliases](https://github.com/retrozinndev/colorshell/wiki/Configuration#aliases)
+
 ## Managing Bluetooth
 [Open the Control Center](#opening-the-control-center) and click on the more(right-arrow) at the right side of the Bluetooth Tile.
 
