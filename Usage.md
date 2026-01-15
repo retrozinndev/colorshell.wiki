@@ -45,7 +45,7 @@ $ colorshell run %hello
 
 hello world!
 ```
-psst! if you're using [UWSM], the command will automatically run with it!
+_psst! if you're using [UWSM], the command will automatically run with it!_ <br>
 Learn more on [Configuration#aliases](https://github.com/retrozinndev/colorshell/wiki/Configuration#aliases)
 
 ## Managing Bluetooth
