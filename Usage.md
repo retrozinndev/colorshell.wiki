@@ -45,7 +45,7 @@ $ colorshell run %hello
 
 hello world!
 ```
-
+psst! if you're using [UWSM], the command will automatically run with it!
 Learn more on [Configuration#aliases](https://github.com/retrozinndev/colorshell/wiki/Configuration#aliases)
 
 ## Managing Bluetooth
@@ -121,3 +121,7 @@ Toggle the Tiling orientation by pressing <kbd>SUPER</kbd> + <kbd>J</kbd>
 
 ### Pseudo-tiling
 Toggle pseudo-tiling for the current window by pressing <kbd>SUPER</kbd> + <kbd>P</kbd>
+
+
+<!-- External Links -->
+[uwsm]: https://wiki.hypr.land/Useful-Utilities/Systemd-start
