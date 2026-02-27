@@ -184,7 +184,7 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Default: `3600` (1 hour)
 
 ##### `listeners`
-- Type: `object` of `object`s
+- Type: `object` of `object`
 - Description: List of custom idle listeners for hypridle. Add one in this format: `"listener_name": { "timeout": 1200, "on_timeout": "notify-send test 'listener notified!'" }`
 - Default: `{}`
 
