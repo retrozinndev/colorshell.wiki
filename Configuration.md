@@ -31,6 +31,18 @@ Usually, colorshell will write a default config if it doesn't exist in your user
         "enable_helper": true,
         "hide_if_single": false
     },
+    "screen_recording": {
+        "include_audio": true
+    },
+    "idle": {
+        "lock_timeout": 3600,
+        "ignore_dbus_inhibit": false,
+        "ignore_systemd_inhibit": false,
+        "ignore_wayland_inhibit": false,
+        "inhibit_sleep": 2,
+
+        "listeners": {}
+    },
     "aliases": {
         "terminal": "kitty",
         "file_manager": "nautilus",
@@ -148,6 +160,37 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `boolean`
 - Description: Whether to hide the workspaces indicator widget if there's only a single workspace in use
 - Default: `false`
+
+
+### `screen_recording`
+- Type: `object`
+- Description: Configure the screen recorder behavior.
+
+#### Properties:
+##### `include_audio`
+- Type: `boolean`
+- Description: Whether to include desktop audio in the screen recording
+- Default: `true`
+
+
+### `idle`
+- Type: `object`
+- Description: Idle daemon configuration. Colorshell wraps hypridle behind the scenes to do the work.
+
+#### Properties:
+##### `lock_timeout`
+- Type: `number`
+- Description: Idle timeout in seconds for the session to be locked(uses hyprlock)
+- Default: `3600` (1 hour)
+
+##### `listeners`
+- Type: `object` of `object`s
+- Description: List of custom idle listeners for hypridle. Add one in this format: `"listener_name": { "timeout": 1200, "on_timeout": "notify-send test 'listener notified!'" }`
+- Default: `{}`
+
+##### Other properties
+They're the same as in the [Hyprland Wiki/hypridle](https://wiki.hypr.land/Hypr-Ecosystem/hypridle) (custom listeners are an exception) 
+You can add custom listeners by using the [`idle:listeners`](https://github.com/retrozinndev/colorshell/wiki/Configuration#listeners) property.
 
 
 ### `aliases`
