@@ -24,13 +24,17 @@
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): polkit agent for Hyprland (if it's not working, use [`polkit-gnome`](https://gitlab.gnome.org/Archive/policykit-gnome))
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
-- [`typescript`](/microsoft/typescript): the TypeScript compiler
-- [`ibus`](/ibus/ibus): input bus, allows composing special characters in linux apps(GTK4 now needs this for accents and special character composing)
+- [`typescript`](/microsoft/typescript): The TypeScript compiler
+- [`fcitx5`](/fcitx/fcitx5): Input bus, allows composing special characters in linux apps (needed for accurate composing)
+- [`fcitx5-configtool`](/fcitx/fcitx5): Configuration tool for fcitx5
+- [`fcitx5-qt`](/fcitx/fcitx5): Fcitx5 module for QT
+- [`fcitx5-gtk`](/fcitx/fcitx5): Fcitx5 module for GTK
 - [`aylurs-gtk-shell-git`](/Aylur/ags): cli to compile colorshell
 - [`libastal-meta`](/Aylur/astal): astal libraries(bluetooth, network, mpris...)
 - [`dart-sass`](/sass/dart-sass): compile the sass stylesheets(needed at runtime)
 - [`python-pywal16`](/dylanaraps/pywal): color scheme generator used in the shell
-- [`hyprshot`](/Gustash/Hyprshot): screenshot tool for Hyprland
+- [`grim`](https://sr.ht/~emersion/grim): screenshot tool
+- [`slurp`](/emersion/slurp): screen area-selection tool
 - [`hyprsunset`](/hyprwm/hyprsunset): blue light filters for Hyprland
 - [`pnpm`](/pnpm/pnpm): package manager for node, used at compile-time
 
@@ -38,7 +42,7 @@
 Before running the command below, ensure you have [yay] installed, or replace it with your preferred one of the [AUR helpers]. <br>
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
-yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 ibus procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
+yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 hyprshot hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
 ```
 
