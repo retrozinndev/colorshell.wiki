@@ -1,6 +1,6 @@
 This page explains how to use some of the nice features included in this shell.
 
-> [!warning]
+> [!note]
 > Wireless Network(Wi-Fi) is not supported yet. Please contribute if you have a
 > Wi-Fi card.
 
@@ -9,9 +9,11 @@ It's possible to do so by pressing <kbd>SUPER</kbd> + <kbd>W</kbd> or by [openin
 Not seeing your wallpapers? Set the environment variable `$WALLPAPERS` in your Hyprland config to your wallpapers directory and restart your Hyprland session!
 
 ## Taking a Screenshot
-You can do that by simply pressing <kbd>SUPER</kbd> + <kbd>Print</kbd> OR select a specific region by only pressing <kbd>Print</kbd>
+To take a complete screenshot, press <kbd>SUPER</kbd> + <kbd>Print</kbd>.
+To take a region-specific screenshot, use <kbd>Print</kbd> only.
+To take a screenshot of the focused client(window)'s area, press <kbd>ALT</kbd> + <kbd>Print</kbd>
 
-## Don't Disturb
+## Don't Disturb (DND)
 Want to hide the notification popups? Enable the DND mode by [opening the control center](#opening-the-control-center) and toggling the "Don't Disturb" tile.
 
 ## Managing Audio
@@ -53,27 +55,30 @@ Learn more on [Configuration#aliases](https://github.com/retrozinndev/colorshell
 
 ### Adding new Devices
 Click on the spinning arrow button inside the Bluetooth page to enable device discovery, 
-wait for your new device to show up and click on it.
+wait for your new device to show up and choose it.
 
 ### Remove a device
-In the bluetooth page, click on the 'x' button of the desired device.
+In the Bluetooth page, click on the 'x'(or trash) button of the desired device.
 
 
-## Reloading colorshell
-This will reload the entire shell! You can do that by pressing <kbd>SUPER</kbd> + <kbd>F7</kbd> OR by running `colorshell reload` on your [terminal](#opening-the-terminal).
+## Reloading the shell
+> [!warning]
+> This will reload the entire shell! 
 
-## Opening the Terminal
-The default terminal is `kitty`, you can start it by pressing <kbd>SUPER</kbd> + <kbd>K</kbd>
+You can do so by pressing <kbd>SUPER</kbd> + <kbd>F7</kbd> OR by running `colorshell reload` in your terminal.
 
 ## Opening the Control Center
 You can click in the top-right button in the top bar, or via key combination: <kbd>SUPER</kbd> + <kbd>N</kbd>
 
+
 ## Opening the Date/Media Window
 You can do so by pressing <kbd>SUPER</kbd> + <kbd>M</kbd>
 
+
 ## Searching your apps
 Click the four-squares icon on the top bar to open the full-screen app search. You can close it by pressing the <kbd>Esc</kbd>(Escape) key, or by clicking outside of it.
-Want to do it in a quicker way? Open the [multi-functional runner](#opening-the-runner) and search for your applications right-away!
+Want to do it in a quicker way? Open the [multi-functional runner](#opening-the-runner) and do your search!
+
 
 ## Opening the Runner
 Colorshell's Runner has a lot of built-in functions! 
@@ -99,28 +104,15 @@ This one's very useful! You can search through your history by adding `>` as a p
 ### Controlling media
 You can quickly control the currently-playing media by adding the `:` prefix.
 
-### Search the web
+### Searching the web
 Quickly start a search in the web by adding `?` as a prefix to your search.
+
+### Select-to-kill window
+You can start the select-to-kill mode with `:k` command in the runner
 
 
 ## Quick-lock
-You can quickly lock access to your user by pressing <kbd>SUPER</kbd> + <kbd>L</kbd> OR by clicking the lock button on control center.
-
-## Controlling windows
-### Toggle floating
-To make the current window float(removes the window from tiling), press <kbd>SUPER</kbd> + <kbd>F</kbd>
-
-### Changing focus
-Change focus from window to window by pressing <kbd>SUPER</kbd> + Arrow Keys(direction).
-
-### Moving
-You can do that by pressing <kbd>SUPER</kbd> + <kbd>Shift</kbd> + Arrow Keys(direction).
-
-### Toggling tiling orientation
-Toggle the Tiling orientation by pressing <kbd>SUPER</kbd> + <kbd>J</kbd>
-
-### Pseudo-tiling
-Toggle pseudo-tiling for the current window by pressing <kbd>SUPER</kbd> + <kbd>P</kbd>
+You can quickly lock access to your user by pressing <kbd>SUPER</kbd> + <kbd>L</kbd> OR by clicking the lock button in the control center.
 
 
 <!-- External Links -->
