@@ -33,6 +33,8 @@ Please note that this is still in the experimental state ;P
 ```zsh
 nix profile add "github:retrozinndev/colorshell/ryo"
 ```
+> [!warning]
+> For Nix: Don't forget to use a valid [`hyprpaper`](https://wiki.hypr.land/Hypr-Ecosystem/hyprpaper) configuration before running the shell!
 
 ## Starting Hyprland
 The recommended way was to start Hyprland by using UWSM(Universal Wayland Session Manager), but vaxry decided to not recommend it anymore, due to some issues. 
