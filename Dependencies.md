@@ -6,8 +6,8 @@
 - [`hyprland`](/hyprwm/Hyprland): of course 😝 
 - [`hypridle`](/hyprwm/hypridle): idle daemon for Hyprland
 - [`hyprlock`](/hyprwm/hyprlock): lock screen for Hyprland
-- [`curl`](/curl/curl): fetch stuff from http(s), it is used to fetch the installation script(you may not remove it after installation)
-- [`git`](/git/git): version control system, used in the installation(you probably don't want to remove it too)
+- [`curl`](/curl/curl): fetch stuff via http. it's used to fetch the installation script(you may not remove it after installation)
+- [`git`](/git/git): version control system, used in the installation(you probably want this)
 - [`jq`](/jqlang/jq): json interpreter, used in the installation process and update script(you should also not remove it after installation)
 - [`hyprpaper`](/hyprwm/hyprpaper): wallpaper daemon for Hyprland
 - [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
