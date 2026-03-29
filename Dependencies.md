@@ -21,6 +21,7 @@
 - [`glycin`](https://gitlab.gnome.org/GNOME/glycin): image processing library (used in wallpapers plugin)
 - [`glycin-gtk4`](https://gitlab.gnome.org/GNOME/glycin): library that better integrates glycin with gtk4
 - [`networkmanager`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager): network managing tool. enable `NetworkManager` service on systemd after installing it with `sudo systemctl enable NetworkManager` for the network to work correctly.
+- [`nm-connection-editor`](https://gitlab.gnome.org/GNOME/network-manager-applet): manage networkmanager connections
 - [`pipewire`](https://gitlab.freedesktop.org/pipewire/pipewire/): Audio server
 - [`hyprpolkitagent`](/hyprwm/hyprpolkitagent): polkit agent for Hyprland (if it's not working, use [`polkit-gnome`](https://gitlab.gnome.org/Archive/policykit-gnome))
 - [`gjs`](/GNOME/gjs): GnomeJS, GObject Bindings for JavaScript
@@ -42,7 +43,7 @@
 Before running the command below, ensure you have [yay] installed, or replace it with your preferred one of the [AUR helpers]. <br>
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
-yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 grim slurp hyprsunset wf-recorder overskride 
+yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk nm-connection-editor procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 grim slurp hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager
 ```
 
