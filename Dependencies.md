@@ -44,7 +44,7 @@ Before running the command below, ensure you have [yay] installed, or replace it
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
 yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk nm-connection-editor procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 grim slurp hyprsunset wf-recorder overskride 
-sudo systemctl enable --now NetworkManager
+sudo systemctl enable --now NetworkManager hyprpolkitagent
 ```
 
 # 🌟 Optional
