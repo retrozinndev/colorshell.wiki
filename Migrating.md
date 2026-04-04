@@ -58,7 +58,7 @@ pacman -S --needed fcitx5 fcitx5-configtool fcitx5-qt
 Colorshell started implementing its own `grim` and `slurp` abstraction, meaning it doesn't need the `hyprshot` program anymore.
 You can remove the unused package(please run as super-user):
 ```zsh
-pacman -D --asexplicit grim slurp # mark both as explicitly installed, so they
+pacman -D --asexplicit grim slurp # mark both as explicitly installed, so they don't get removed when uninstalling hyprshot
 pacman -Rns hyprshot
 ```
 
