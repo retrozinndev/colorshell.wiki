@@ -13,7 +13,6 @@
 - [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
 - [`hyprpicker`](/hyprwm/hyprpicker): color picker for Hyprland
 - [`kitty`](/kovidgoyal/kitty): terminal emulator with GPU acceleration that supports image rendering! 🐱 (You need this to open terminal windows in Hyprland in the first time)
-- [`esbuild`](https://github.com/evanw/esbuild): bundle the shell executable ;P
 - [`procps-ng`](https://gitlab.com/procps-ng/procps): process locating tools
 - [`cliphist`](/sentriz/cliphist): clipboard manager
 - [`socat`](https://repo.or.cz/socat.git): socket communication support for the shell(makes CLI calls faster)
@@ -44,7 +43,7 @@
 Before running the command below, ensure you have [yay] installed, or replace it with your preferred one of the [AUR helpers]. <br>
 This is the command to install all of the packages above **(will only work with Arch Linux or an Arch-based distro!)**:
 ```nushell
-yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk nm-connection-editor procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta esbuild python-pywal16 grim slurp hyprsunset wf-recorder overskride 
+yay -Syu --needed git gobject-introspection ttf-nerd-fonts-symbols-mono curl uwsm hyprland hypridle hyprlock hyprpaper socat hyprpicker kitty cliphist wireplumber networkmanager pipewire dart-sass glycin glycin-gtk4 fcitx5 fcitx5-qt fcitx5-configtool fcitx5-gtk nm-connection-editor procps-ng hyprpolkitagent jq pnpm gjs typescript aylurs-gtk-shell-git libastal-meta python-pywal16 grim slurp hyprsunset wf-recorder overskride 
 sudo systemctl enable --now NetworkManager hyprpolkitagent
 ```
 
