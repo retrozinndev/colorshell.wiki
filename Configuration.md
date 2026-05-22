@@ -195,7 +195,7 @@ You can add custom listeners by using the [`idle:listeners`](https://github.com/
 
 ### `aliases`
 - Type: `object`
-- Description: App/Command alias list. This is internally used to launch default applications, like `file_manager` with the <kbd>SUPER</kbd> + <kbd>E</kbd> bind, `terminal` for the default terminal and `media` for the default media player. But you can also add your own aliases for you to use in your user config.(p.s.: You can manually launch these aliases with `colorshell run %alias_name`(keep the `%` character for aliases))
+- Description: App/Command alias list. This is internally used to launch default applications, like `file_manager`, `terminal` and `media`. But you can also add your own custom aliases. (p.s.: You can manually launch these aliases with `colorshell run -a alias_name`)
 
 #### Default properties:
 ##### `terminal`
