@@ -7,27 +7,28 @@ sh -c "colorshell lock && sleep .8s && colorshell screenshot full"
 - Your lock screen screenshot will appear your `XDG_PICTURES_DIR/Screenshots` (usually `~/Pictures/Screenshots`).
 
 ## There's a CLI!
-colorshell has an built-in command-line interface for you to use in your configs! You can check it's help docs with `colorshell help` :3
+Colorshell has an built-in command-line interface for you to use in your config!<br>
+You can check it's docs with `colorshell --help` :3
 
 
 ## Uninstalling
 We're at our goodbyes already...?!
 
+<!-- Haruhi team, assemble!! -->
 <img width="78" height="58" alt="chibi Haruhi Suzumiya crying" src="https://github.com/user-attachments/assets/7dbdf3dd-2f5a-47c0-bf9c-46333007e865" />
 
-> [!note]
-> Nix users can just remove the nix flake from their system:
-> ```zsh
-> nix profile remove colorshell
-> ```
-
-You can remove colorshell from your system just by running:
+### AUR
 ```zsh
-rm -r ~/.local/bin/colorshell $XDG_DATA_HOME/colorshell $XDG_CACHE_DIR/colorshell $XDG_CONFIG_HOME/colorshell
+yay -Rns colorshell-git
 ```
 
+### Nix/NixOS
+```zsh
+nix profile remove colorshell
+```
 
-If you also want to remove all the dependencies, you can edit the first command of [Dependencies#Quick Install](https://github.com/retrozinndev/colorshell/wiki/Dependencies#quick-install), replacing the `-Syu` part with `-Rns`.
-> [!warning]
-> This will remove all the packages listed in [Dependencies](https://github.com/retrozinndev/colorshell/wiki/Dependencies)!! 
-> Use this with caution: please check which packages from the list you want to keep in your system.
+### From manual installation
+You can remove colorshell from your user just by running:
+```zsh
+rm -rf ~/.local/bin/colorshell ~/.local/share/colorshell
+```
