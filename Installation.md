@@ -21,7 +21,7 @@ Ohh, you'll have to manually build the shell... <br>
 Reach to [Manual Installation](#manual-installation) for a guide.
 
 ## Manual Installation
-1. Search for equivalent dependencies to those listen in Wiki/Dependencies for your distro.
+1. Search for equivalent dependencies to those listen in [Wiki/Dependencies] for your distro.
 2. Install `pnpm`, `curl` and `jq`.
 3. Install colorshell with:
 ```zsh
