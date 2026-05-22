@@ -5,7 +5,7 @@
 > [!tip]
 > You can click the package name to go right to its source code
 
-# 📦 Needed Packages
+## 📦 Needed Packages
 - [`hyprland`](/hyprwm/Hyprland): of course 😝 
 - [`hyprpaper`](/hyprwm/hyprpaper): wallpaper daemon for Hyprland
 - [`gobject-introspection`](https://gitlab.gnome.org/GNOME/gobject-introspection): GObject Introspection libraries support
@@ -23,7 +23,7 @@
 - [`grim`](https://sr.ht/~emersion/grim): screenshot tool
 - [`slurp`](/emersion/slurp): screen area-selection tool (for taking screenshots)
 
-# 🌟 Optional
+## 🌟 Optional
 - [`uwsm`](/Vladimir-csp/uwsm): the universal wayland session manager, dynamically supported by the shell
 - [`cliphist`](/sentriz/cliphist): clipboard manager (needed for the clipboard history feature to work)
 - [`hyprsunset`](/hyprwm/hyprsunset): blue light filters for Hyprland (controlled via control center)
