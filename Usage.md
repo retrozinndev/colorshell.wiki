@@ -16,6 +16,10 @@ See `colorshell screenshot --help`. You need `grim` and `slurp` installed for it
 Enable DND by [opening the control center](#opening-the-control-center) and toggling the
 "Don't Disturb" tile.
 
+## Running apps/commands
+You can run commands with `colorshell run -c "command"`.
+It also supports executing desktop entries!!
+
 ## Managing Audio
 ### Per-app volume mixer
 [Open the Control Center](#opening-the-control-center) and click on the right-arrow button on 
