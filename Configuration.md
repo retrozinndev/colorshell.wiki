@@ -34,15 +34,6 @@ Usually, colorshell will write a default config if it doesn't exist in your user
     "screen_recording": {
         "include_audio": true
     },
-    "idle": {
-        "lock_timeout": 3600,
-        "ignore_dbus_inhibit": false,
-        "ignore_systemd_inhibit": false,
-        "ignore_wayland_inhibit": false,
-        "inhibit_sleep": 2,
-
-        "listeners": {}
-    },
     "aliases": {
         "terminal": "kitty",
         "file_manager": "nautilus",
@@ -52,6 +43,7 @@ Usually, colorshell will write a default config if it doesn't exist in your user
         "date_format": "%A %d, %H:%M"
     },
     "misc": {
+        "match_window_border_color": true,
         "play_bell_on_volume_change": true
     }
 }
@@ -229,6 +221,11 @@ You can add custom listeners by using the [`idle:listeners`](https://github.com/
 - Description: Miscellaneous options to tweak shell features
 
 #### Properties:
+##### `match_window_border_color`
+- Type: `boolean`
+- Description: Whether to match window's border color with the shell's color scheme
+- Default: `true`
+
 ##### `play_bell_on_volume_change`
 - Type: `boolean`
 - Description: Whether to play a bell sound effect on volume change(increase/decrease)
