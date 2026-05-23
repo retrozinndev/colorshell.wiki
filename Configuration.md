@@ -60,40 +60,39 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Configure notification timeouts, position and other features.
 
-#### Properties:
-##### `timeout_low`
+#### `timeout_low`
 - Type: `number`
 - Description: Low-priority notification timeout in milliseconds
 - Default: `4000`
 
-##### `timeout_normal`
+#### `timeout_normal`
 - Type: `number`
 - Description: Common notification timeout in milliseconds
 - Default: `6000`
 
-##### `timeout_critical`
+#### `timeout_critical`
 - Type: `number`
 - Description: Critical notification timeout in milliseconds (0ms makes the notification stay, until manual dismiss)
 - Default: `0`
 
-##### `position_h`
+#### `position_h`
 - Type: `string`
 - Description: Horizontal position of the notification popup
 - Values: `"left"`, `"center"` or `"right"`
 - Default: `"right"`
 
-##### `position_v`
+#### `position_v`
 - Type: `string`
 - Description: Vertical position of the notification popup
 - Values: `"top"`, `"center"` or `"bottom"`
 - Default: `"top"`
 
-##### `dismiss_on_unhover`
+#### `dismiss_on_unhover`
 - Type: `boolean`
 - Description: Whether to instantly dismiss the notification after unhovering the popup
 - Default: `false`
 
-##### `hold_on_hover`
+#### `hold_on_hover`
 - Type: `boolean`
 - Description: Whether to pause the notification timeout while hovering the notification
 - Default: `true`
@@ -103,8 +102,7 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Configure the hyprsunset blue-light filter
 
-#### Properties:
-##### `save_on_shutdown`
+#### `save_on_shutdown`
 - Type: `boolean`
 - Description: Whether to save the night light temperature and gamma properties on disk on power/session actions(suspend, log out, power off, reboot)
 - Default: `true`
@@ -114,20 +112,19 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Configure wallpaper placement and color generation options
 
-#### Properties:
-##### `positioning`
+#### `positioning`
 - Type: `string`
 - Description: Wallpaper positioning method
 - Values: `"fill"`, `"cover"`, `"contain"` or `"tile"`
 - Default: `"cover"`
 
-##### `color_mode`
+#### `color_mode`
 - Type: `string`
 - Description: Color generation mode
 - Values: `"darken"` or `"lighten"`
 - Default: `"darken"`
 
-##### `splash`
+#### `splash`
 - Type: `boolean`
 - Description: Whether to enable Hyprland's random splash text to render on the wallpaper
 - Default: `true`
@@ -137,18 +134,17 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Configure the workspace indicator widget of the top bar
 
-#### Properties:
-##### `always_show_id`
+#### `always_show_id`
 - Type: `boolean`
 - Description: Whether to always show the workspace ID(number) in the workspace indicators
 - Default: `false`
 
-##### `enable_helper`
+#### `enable_helper`
 - Type: `boolean`
 - Description: Whether to enable colorshell's Workspace Helper, which automatically shows the workspace ID for better navigation between distant workspaces (e.g.: if there are only two workspaces(1 and 5), colorshell will automatically reveal the 5th workspace ID for better keyboard navigation(only if `workspaces:always_show_id` is disabled))
 - Default: `true`
 
-##### `hide_if_single`
+#### `hide_if_single`
 - Type: `boolean`
 - Description: Whether to hide the workspaces indicator widget if there's only a single workspace in use
 - Default: `false`
@@ -158,38 +154,17 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Configure the screen recorder behavior.
 
-#### Properties:
-##### `include_audio`
+#### `include_audio`
 - Type: `boolean`
 - Description: Whether to include desktop audio in the screen recording
 - Default: `true`
-
-
-### `idle`
-- Type: `object`
-- Description: Idle daemon configuration. Colorshell wraps hypridle behind the scenes to do the work.
-
-#### Properties:
-##### `lock_timeout`
-- Type: `number`
-- Description: Idle timeout in seconds for the session to be locked(uses hyprlock)
-- Default: `3600` (1 hour)
-
-##### `listeners`
-- Type: `object` of `object`
-- Description: List of custom idle listeners for hypridle. Add one in this format: `"listener_name": { "timeout": 1200, "on_timeout": "notify-send test 'listener notified!'" }`
-- Default: `{}`
-
-##### Other properties
-They're the same as in the [Hyprland Wiki/hypridle](https://wiki.hypr.land/Hypr-Ecosystem/hypridle) (custom listeners are an exception) 
-You can add custom listeners by using the [`idle:listeners`](https://github.com/retrozinndev/colorshell/wiki/Configuration#listeners) property.
 
 
 ### `aliases`
 - Type: `object`
 - Description: App/Command alias list. This is internally used to launch default applications, like `file_manager`, `terminal` and `media`. But you can also add your own custom aliases. (p.s.: You can manually launch these aliases with `colorshell run -a alias_name`)
 
-#### Default properties:
+#### Default entries:
 ##### `terminal`
 - Type: `string`
 - Description: Default terminal command
@@ -210,23 +185,22 @@ You can add custom listeners by using the [`idle:listeners`](https://github.com/
 - Type: `object`
 - Description: Clock format configurations
 
-#### Properties:
-##### `date_format`
+#### `date_format`
 - Type: `string`
 - Description: The top bar clock format (uses the same gnu's date format, see [here](https://man.archlinux.org/man/date.1#DESCRIPTION))
 - Default: `"%A %d, %H:%M"`
+
 
 ### `misc`
 - Type: `object`
 - Description: Miscellaneous options to tweak shell features
 
-#### Properties:
-##### `match_window_border_color`
+#### `match_window_border_color`
 - Type: `boolean`
 - Description: Whether to match window's border color with the shell's color scheme
 - Default: `true`
 
-##### `play_bell_on_volume_change`
+#### `play_bell_on_volume_change`
 - Type: `boolean`
 - Description: Whether to play a bell sound effect on volume change(increase/decrease)
 - Default: `true`
