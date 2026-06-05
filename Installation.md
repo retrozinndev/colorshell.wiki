@@ -47,6 +47,7 @@ end);
 
 That's it, now you can enjoy colorshell in your system!! 
 If you run into an problem or bug, consider reporting it by creating a new issue at the [Issues] page :D
+
 Thank you so much for using colorshell! ❤️ 
 
 <!-- Wiki pages -->
