@@ -45,8 +45,8 @@ hl.on("hyprland.start", function()
 end);
 ```
 
-That's just it, now you can enjoy colorshell in your system!! 
-If you run into an issue, consider creating a new issue in the [Issues] page. <br>
+That's it, now you can enjoy colorshell in your system!! 
+If you run into an problem or bug, consider reporting it by creating a new issue at the [Issues] page :D
 Thank you so much for using colorshell! ❤️ 
 
 <!-- Wiki pages -->
