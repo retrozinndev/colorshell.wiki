@@ -84,7 +84,7 @@ You can do so by running `colorshell reload`.
 You can click in the top-right button in the top bar.
 
 ## Opening the Date/Media Window
-You can do so by pressing <kbd>SUPER</kbd> + <kbd>M</kbd>
+You can do so by running `colorshell toggle -w center-window`.
 
 ## Searching your apps
 Click the four-squares icon on the top bar to open the full-screen app search. You can close it by pressing the <kbd>Esc</kbd>(Escape) key, or by clicking outside of it.
