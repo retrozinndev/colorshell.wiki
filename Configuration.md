@@ -39,6 +39,12 @@ Usually, colorshell will write a default config if it doesn't exist in your user
         "file_manager": "nautilus",
         "media": "amberol"
     },
+    "runner": {
+        "search_on_open": false,
+        "max_results": 24,
+        "ignore_empty_search": true,
+        "show_tips": true
+    },
     "clock": {
         "date_format": "%A %d, %H:%M"
     },
@@ -180,6 +186,29 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Description: Default media player command
 - Default: `"amberol"`
 
+### `runner`
+- Type: `object`
+- Description: Tinker with the Multi-functional Runner's behavior
+
+##### `search_on_open`
+- Type: `boolean`
+- Description: Whether to search upon opening the runner(useful with `runner:ignore_empty_search` to show results on open)
+- Default: `false`
+
+##### `max_results`
+- Type: `number`
+- Description: Limit of search results. Set to 0 for unlimited
+- Default: `24`
+
+##### `ignore_empty_search`
+- Type: `boolean`
+- Description: Whether to skip searching if the search string(text) is empty
+- Default: `true`
+
+##### `show_tips`
+- Type: `boolean`
+- Description: Whether to show placeholder results with tips on usage when the search is empty, or when there aren't results for the current search. Conflicts with `runner:ignore_empty_search`(if both enabled, tips won't show when search is empty)
+- Default: `true`
 
 ### `clock`
 - Type: `object`
