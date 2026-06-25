@@ -5,7 +5,7 @@ Thanks for being interested on it ❤️
 ### AUR
 Arch Linux or Arch-based distros(e.g.: CachyOS, Manjaro, EndeavourOS, Nyarch Linux...)
 ```zsh
-yay -S colorshell-git
+yay -Sy colorshell-git
 ```
 
 ### Nix/NixOS
