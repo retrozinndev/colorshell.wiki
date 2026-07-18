@@ -19,8 +19,9 @@ We're at our goodbyes already...?!
 
 ### AUR
 ```zsh
-yay -Rns colorshell-git
+yay -Rns colorshell
 ```
+(or `colorshell-git` if you use the latest commit version)
 
 ### Nix/NixOS
 ```zsh
