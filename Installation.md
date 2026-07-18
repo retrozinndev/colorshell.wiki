@@ -5,14 +5,15 @@ Thanks for being interested on it ❤️
 ### AUR
 Arch Linux or Arch-based distros(e.g.: CachyOS, Manjaro, EndeavourOS, Nyarch Linux...)
 ```zsh
-yay -Sy colorshell-git
+yay -Sy colorshell
 ```
+(or `colorshell-git` if you want the latest commit version)
 
 ### Nix/NixOS
 You can install colorshell as you would install any flake, thanks to [**@conroy-cheers**](/conroy-cheers)! <br>
 Please note that this is still in the experimental state and might have something broken ;P
 ```zsh
-nix profile add "github:retrozinndev/colorshell/ryo"
+nix profile add "github:retrozinndev/colorshell/main"
 ```
 
 ### Others
