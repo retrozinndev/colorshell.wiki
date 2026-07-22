@@ -23,8 +23,10 @@ Usually, colorshell will write a default config if it doesn't exist in your user
     },
     "wallpaper": {
         "positioning": "cover",
-        "color_mode": "darken",
         "splash": true
+    },
+    "color": {
+        "backend": "default"
     },
     "workspaces": {
         "always_show_id": false,
@@ -124,16 +126,20 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Values: `"fill"`, `"cover"`, `"contain"` or `"tile"`
 - Default: `"cover"`
 
-##### `color_mode`
-- Type: `string`
-- Description: Color generation mode
-- Values: `"darken"` or `"lighten"`
-- Default: `"darken"`
-
 ##### `splash`
 - Type: `boolean`
 - Description: Whether to enable Hyprland's random splash text to render on the wallpaper
 - Default: `true`
+
+### `color`
+- Type: `object`
+- Description: Modify color engine settings
+
+##### `backend`
+- Type: `string`
+- Description: The color engine's preferred backend
+- Default: `"default"`
+- Options: `"wal"`(default), `"colorthief"`, `"modern_colorthief"`, `"haishoku"`... (see `wal --backend` for a complete list)
 
 
 ### `workspaces`
