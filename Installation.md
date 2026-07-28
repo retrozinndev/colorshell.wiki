@@ -26,9 +26,8 @@ Reach to [Manual Installation](#manual-installation) for a guide.
 2. Install `pnpm`, `curl` and `jq`.
 3. Install colorshell with:
 ```zsh
-bash -c "bash <(curl -s https://raw.githubusercontent.com/retrozinndev/colorshell/refs/heads/main/install.sh)"
+bash <(curl -fsSL https://clsh.retrozinn.dev/install.sh)
 ```
-(i really need a smaller uri)
 
 4. Add `~/.local/bin` to your PATH:
 
