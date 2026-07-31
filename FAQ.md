@@ -37,6 +37,15 @@ sh -c "colorshell lock && sleep .8s && colorshell screenshot full"
 - Your lock screen screenshot will appear your `XDG_PICTURES_DIR/Screenshots` (usually `~/Pictures/Screenshots`).
 
 
+## Wallpaper does not appear
+Usually comes with these little messages:
+```
+(colorshell:328024): Colorshell-WARNING **: 22:03:43.047: Wallpaper: hyprpaper isn't currently running or it couldn't be spotted.
+(colorshell:328024): Colorshell-WARNING **: 22:03:43.047: Wallpaper: Functionality like wallpaper hot-reloading may not work
+```
+Colorshell no more starts hyprpaper by itself, you either add `hyprpaper` to your auto-start or you use the systemd service(`hyprpaper.service` in user scope).
+
+
 ## CLI (Command-Line Interface)
 Colorshell has an built-in command-line interface for you to use in your config!<br>
 You can check it's docs with `colorshell --help` :3
