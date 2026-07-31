@@ -3,10 +3,7 @@ To build the shell, run a development build or make a release build, you can use
 The most complicated ones have a help flag, so you can learn from there.
 
 ### Dependencies
-These are development-only dependencies(by package name on AUR):
-- `aylurs-gtk-shell-git`
-  
-Plus, you also need the packages listed in [Wiki/Dependencies]!
+You need all of the packages listed in [Wiki/Dependencies].
 
 ### Building
 In a common build, the shell's gresource(icons and sass) will be targeted to the build output directory by default.
@@ -32,9 +29,17 @@ or if you actually only want to run the current build instead of building again:
 pnpm start
 ```
 
+## Nix dependency hash
+There's a script I made for you to quickly check and auto-update npm/pnpm dependency hashes:
+```zsh
+pnpm check:nix
+```
 
 ## Compositor API
 This section describes and guides you on how to implement colorshell's Compositor API for your Wayland Compositor.
 
 > [!note]
 > TODO
+
+<!-- links -->
+[wiki/dependencies]: https://github.com/retrozinndev/colorshell/wiki/Dependencies
