@@ -45,6 +45,9 @@ Usually comes with these little messages:
 ```
 Colorshell no more starts hyprpaper by itself, you either add `hyprpaper` to your auto-start or you use the systemd service(`hyprpaper.service` in user scope).
 
+## Can I use AI to contribute?
+You must not use AI, unless if you're a developer(or can at least understand the code) and you review the generated code, confirm that it works as expected and it isn't trash code, you're good to go.
+
 
 ## CLI (Command-Line Interface)
 Colorshell has an built-in command-line interface for you to use in your config!<br>
