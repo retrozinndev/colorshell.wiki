@@ -35,6 +35,33 @@ There's a script I made for you to quickly check and auto-update npm/pnpm depend
 pnpm check:nix
 ```
 
+## ColorEngine
+`ColorEngine` is a system that can abstract a variety of color scheme generators into a common interface for generating colors.
+
+You can implement one by following examples, e.g.: [`Pywal16`](https://github.com/retrozinndev/colorshell/blob/main/src/modules/color/engine/pywal16.ts)(for the pywal16 color generator).
+
+### Implementation
+`ColorEngine` is a simple interface that provides the following methods: `getColors` and `getColorsAsync`, which generates the color scheme with the desired tool for the implementation(there are also some extra fields, just take a look at the interface declaration, it's pretty descriptive).
+
+Both should return a complete `ColorEngine.Color` object with the colors being CSS values in the string format(you can use `oklch` transforms and things like `calc` to make a color).
+
+New implementations should be placed exactly in the `src/modules/color/engine` directory. Add your implementation class to the `Color.engines` static array, in the [`src/modules/color/index.ts`](https://github.com/retrozinndev/colorshell/blob/main/src/modules/color/index.ts) module; the engine name for the configuration file is the same as the class name, but in lowercase. So using a different engine would be like this, for example:
+
+- New `ColorEngine` implementation added for "matugen"
+  - Implementation class name: "Matugen"
+  - Configuration name for engine: "matugen"(got from class name into lowercase)
+
+- `XDG_CONFIG_HOME/colorshell/config.json`:
+```jsonc
+// ...
+"color": {
+    "engine": "matugen",
+    "backend": "default"
+},
+// ...
+```
+
+
 ## Compositor API
 This section describes and guides you on how to implement colorshell's Compositor API for your Wayland Compositor.
 
