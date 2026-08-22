@@ -26,6 +26,7 @@ Usually, colorshell will write a default config if it doesn't exist in your user
         "splash": true
     },
     "color": {
+        "engine": "pywal16",
         "backend": "default"
     },
     "workspaces": {
@@ -135,11 +136,37 @@ Usually, colorshell will write a default config if it doesn't exist in your user
 - Type: `object`
 - Description: Modify color engine settings
 
+##### `engine`
+- Type: `string`
+- Description: The color engine to be used
+- Default: `"pywal16"`
+- Options: `"pywal16"`, `"pywal16colorful"`, `"static"`
+
 ##### `backend`
 - Type: `string`
 - Description: The color engine's preferred backend
 - Default: `"default"`
-- Options: `"wal"`(default), `"colorthief"`, `"modern_colorthief"`, `"haishoku"`... (see `wal --backend` for a complete list)
+- Options: 
+  - `"pywal16"`, `"pywal16colorful"`: `"wal"`(default), `"colorthief"`, `"modern_colorthief"`, `"haishoku"`... (see `wal --backend` for a complete list)
+  - `"static"`: `"default"`
+
+##### `static`
+- Type: `object`
+- Description: Static color object for the shell to use when `color.engine` is set to `"static"`
+- Default: `undefined`
+- Example: 
+```json
+"static": {
+    "bg_primary": "#24446f",
+    "bg_secondary": "#243c8d",
+    "bg_tertiary": "#3c5178",
+    "bg_translucent_primary": "oklch(from #24446f l c h / .68)",
+    "bg_translucent_secondary": "oklch(from #243c8d, l c h / .68)",
+    "bg_translucent_tertiary": "oklch(from #3c5178, l c h / .68)",
+    "fg_primary": "#ffffff",
+    "fg_disabled": "oklch(from #ffffff calc(l - .1) c h)"
+},
+```
 
 
 ### `workspaces`
