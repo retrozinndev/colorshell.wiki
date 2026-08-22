@@ -11,7 +11,6 @@ yay -Sy colorshell
 
 ### Nix/NixOS
 You can install colorshell as you would install any flake, thanks to [**@conroy-cheers**](/conroy-cheers)! <br>
-Please note that this is still in the experimental state and might have something broken ;P
 ```zsh
 nix profile add "github:retrozinndev/colorshell/main"
 ```
