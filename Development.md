@@ -43,7 +43,7 @@ You can implement one by following examples, e.g.: [`Pywal16`](https://github.co
 ### Implementation
 `ColorEngine` is a simple interface that provides the following methods: `getColors` and `getColorsAsync`, which generates the color scheme with the desired tool for the implementation(there are also some extra fields, just take a look at the interface declaration, it's pretty descriptive).
 
-Both should return a complete `ColorEngine.Color` object with the colors being CSS values in the string format(you can use `oklch` transforms and things like `calc` to make a color).
+Both should return a complete `ColorEngine.Colors` object with the colors being CSS values in the string format(you can use `oklch` transforms and things like `calc` to make a color).
 
 New implementations should be placed exactly in the `src/modules/color/engine` directory. Add your implementation class to the `Color.engines` static array, in the [`src/modules/color/index.ts`](https://github.com/retrozinndev/colorshell/blob/main/src/modules/color/index.ts) module; the engine name for the configuration file is the same as the class name, but in lowercase. So using a different engine would be like this, for example:
 
