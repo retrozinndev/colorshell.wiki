@@ -41,7 +41,7 @@ pnpm check:nix
 You can implement one by following examples, e.g.: [`Pywal16`](https://github.com/retrozinndev/colorshell/blob/main/src/modules/color/engine/pywal16.ts)(for the pywal16 color generator).
 
 ### Implementation
-`ColorEngine` is a simple interface that provides the following methods: `getColors` and `getColorsAsync`, which generates the color scheme with the desired tool for the implementation(there are also some extra fields, just take a look at the interface declaration, it's pretty descriptive).
+`ColorEngine` is a simple interface that provides the following methods: `getColors` and `getColorsAsync`, which generates the color scheme with the desired tool for the implementation(there are also some extra fields, just take a look at the [interface declaration](https://github.com/retrozinndev/colorshell/blob/main/src/modules/color/engine/index.ts), it's pretty descriptive).
 
 Both should return a complete `ColorEngine.Colors` object with the colors being CSS values in the string format(you can use `oklch` transforms and things like `calc` to make a color).
 
