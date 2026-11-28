@@ -46,8 +46,8 @@ Usually comes with these little messages:
 Colorshell no more starts hyprpaper by itself, you either add `hyprpaper` to your auto-start or you use the systemd service(`hyprpaper.service` in user scope).
 
 ## Can I use AI to contribute?
-You must not use AI, unless if you're a developer(or can at least understand the code) and you review the generated code, confirm that it works as expected and it isn't trash code, you're good to go.
-
+You must not use AI, unless if you're a developer and you do review the generated code, be sure that it works as expected and the code doesn't suck ass, you're good.
+Also, I haven't used AI to build the project, any usage of AI is prior to the publishing of the project that come in the form of external contributions from third-parties. I(retrozinndev) explicitly avoid using AI in the project's development myself, but you can do contributions with it if you meet the conditions above.
 
 ## CLI (Command-Line Interface)
 Colorshell has an built-in command-line interface for you to use in your config!<br>
