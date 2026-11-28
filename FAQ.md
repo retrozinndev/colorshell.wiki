@@ -47,7 +47,10 @@ Colorshell no more starts hyprpaper by itself, you either add `hyprpaper` to you
 
 ## Can I use AI to contribute?
 You must not use AI, unless if you're a developer and you do review the generated code, be sure that it works as expected and the code doesn't suck ass, you're good.
-Also, I haven't used AI to build the project, any usage of AI is prior to the publishing of the project that come in the form of external contributions from third-parties. I(retrozinndev) explicitly avoid using AI in the project's development myself, but you can do contributions with it if you meet the conditions above.
+
+Also, I haven't used AI to build the project, any usage of AI is prior to the publishing of the project that came in the form of external contributions from third-parties. I(retrozinndev) explicitly avoid using AI in the project's development myself, but you can contribute to colorshell with it if you meet the conditions above.
+
+We're in the age of AI anyways, so I can't just ignore good PRs and suggestions that improve UX just because it used AI to do the stuff.
 
 ## CLI (Command-Line Interface)
 Colorshell has an built-in command-line interface for you to use in your config!<br>
