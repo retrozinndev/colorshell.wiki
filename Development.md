@@ -29,6 +29,9 @@ or if you actually only want to run the current build instead of building again:
 pnpm start
 ```
 
+## Using AI
+Please refer to [Wiki/FAQ#Can I use AI to contribute?](https://github.com/retrozinndev/colorshell/wiki/FAQ#can-i-use-ai-to-contribute).
+
 ## Nix dependency hash
 There's a script I made for you to quickly check and auto-update npm/pnpm dependency hashes:
 ```zsh
