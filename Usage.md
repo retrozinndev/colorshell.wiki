@@ -48,7 +48,7 @@ P.S.: You need `hyprsunset` installed in order to make this work.
 
 ## Creating command aliases
 Colorshell supports creating command aliases, so you can change it from the config file and it will work everywhere!
-Just add an item to the `"aliases"` part in your config with the name and command you want to execute, then you can run it anywhere with `colorshell run %alias_name`, where `alias_name` is the name of the alias you chose.
+Just add an item to the `"aliases"` part in your config with the name and command you want to execute, then you can run it anywhere with `colorshell run --alias alias_name`, where `alias_name` is the name of the alias you chose.
 Example:
 ```jsonc
 "aliases": {
@@ -56,7 +56,7 @@ Example:
 }
 ```
 ```bash
-$ colorshell run %hello
+$ colorshell run --alias hello
 
 hello world!
 ```
